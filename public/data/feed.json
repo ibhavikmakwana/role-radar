@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-05T23:41:35.304282",
-  "totalJobs": 8469,
+  "generatedAt": "2026-12-06T05:13:07.322044",
+  "totalJobs": 8468,
   "jobs": [
     {
       "id": "gh-5456619008",
@@ -45374,19 +45374,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8813844002",
-      "title": "Delivery Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Tokyo, Japan",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8813844002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8675566002",
       "title": "Delivery Solutions Architect",
       "company": "Databricks",
@@ -45400,15 +45387,28 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8907990002",
+      "id": "gh-8735820002",
       "title": "Delivery Solutions Architect",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Canada",
+      "location": "Melbourne, Australia; Queensland, Australia",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8907990002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735820002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8860663002",
+      "title": "Delivery Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Stockholm, Sweden",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860663002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -45422,32 +45422,6 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8902815002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8735814002",
-      "title": "Delivery Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Mumbai, India",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735814002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8735820002",
-      "title": "Delivery Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Melbourne, Australia; Queensland, Australia",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735820002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -45478,15 +45452,41 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8860663002",
+      "id": "gh-8907990002",
       "title": "Delivery Solutions Architect",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Stockholm, Sweden",
+      "location": "Canada",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860663002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8907990002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8813844002",
+      "title": "Delivery Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Tokyo, Japan",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8813844002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8735814002",
+      "title": "Delivery Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Mumbai, India",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735814002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -45660,19 +45660,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8960976002",
-      "title": "Deployment Strategist",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Munich, Germany",
-      "category": "fde",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960976002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8637736002",
       "title": "Deployment Strategist",
       "company": "Databricks",
@@ -45686,41 +45673,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8630011002",
+      "id": "gh-8960960002",
       "title": "Deployment Strategist",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "India",
+      "location": "Amsterdam, Netherlands",
       "category": "fde",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8630011002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8922945002",
-      "title": "Deployment Strategist",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Sydney, Australia",
-      "category": "fde",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922945002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8960956002",
-      "title": "Deployment Strategist",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "London, United Kingdom",
-      "category": "fde",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960960002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -45738,15 +45699,54 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8960960002",
+      "id": "gh-8960956002",
       "title": "Deployment Strategist",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Amsterdam, Netherlands",
+      "location": "London, United Kingdom",
       "category": "fde",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960960002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8960976002",
+      "title": "Deployment Strategist",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Munich, Germany",
+      "category": "fde",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960976002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8922945002",
+      "title": "Deployment Strategist",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Sydney, Australia",
+      "category": "fde",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922945002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8630011002",
+      "title": "Deployment Strategist",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "India",
+      "category": "fde",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8630011002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -46336,6 +46336,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8932854002",
+      "title": "Enterprise Account Executive - Financial Services",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Remote - New York",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8903962002",
       "title": "Enterprise Account Executive - Financial Services",
       "company": "Databricks",
@@ -46362,28 +46375,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8932854002",
-      "title": "Enterprise Account Executive - Financial Services",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Remote - New York",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8925467002",
+      "id": "gh-8925472002",
       "title": "Enterprise Account Executive, Healthcare",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Remote - New York; Remote - North Carolina",
+      "location": "Remote - California",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925467002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925472002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -46401,15 +46401,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8925472002",
+      "id": "gh-8925467002",
       "title": "Enterprise Account Executive, Healthcare",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Remote - California",
+      "location": "Remote - New York; Remote - North Carolina",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925472002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925467002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -46661,19 +46661,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8934111002",
-      "title": "Forward Deployed Engineer",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Remote - Brazil; Sao Paulo, Brazil",
-      "category": "fde",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8921476002",
       "title": "Forward Deployed Engineer",
       "company": "Databricks",
@@ -46696,6 +46683,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8540455002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8934111002",
+      "title": "Forward Deployed Engineer",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Remote - Brazil; Sao Paulo, Brazil",
+      "category": "fde",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -46921,19 +46921,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8546786002",
-      "title": "GTM Talent Sourcer (Contract)",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Singapore",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546786002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8937105002",
       "title": "GTM Talent Sourcer (Contract)",
       "company": "Databricks",
@@ -46943,6 +46930,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937105002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8546786002",
+      "title": "GTM Talent Sourcer (Contract)",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Singapore",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546786002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47064,6 +47064,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8569574002",
+      "title": "Lakebase Sales Specialist",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Tokyo, Japan",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569574002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8569403002",
       "title": "Lakebase Sales Specialist",
       "company": "Databricks",
@@ -47090,15 +47103,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8569574002",
+      "id": "gh-8569554002",
       "title": "Lakebase Sales Specialist",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Tokyo, Japan",
+      "location": "Milan, Italy",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569574002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569554002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47112,19 +47125,6 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569558002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8569554002",
-      "title": "Lakebase Sales Specialist",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Milan, Italy",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569554002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47194,19 +47194,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8924844002",
-      "title": "Lakebase Sales Specialist (Greater China Region)",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "China",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8924844002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8569578002",
       "title": "Lakebase Sales Specialist (Greater China Region)",
       "company": "Databricks",
@@ -47216,6 +47203,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569578002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8924844002",
+      "title": "Lakebase Sales Specialist (Greater China Region)",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "China",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8924844002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47298,28 +47298,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8892971002",
+      "id": "gh-8403943002",
       "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Remote - Germany",
+      "location": "Remote - United Kingdom",
       "category": "ai",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8892965002",
-      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Amsterdam, Netherlands",
-      "category": "ai",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47350,15 +47337,28 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8403943002",
+      "id": "gh-8892971002",
       "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Remote - United Kingdom",
+      "location": "Remote - Germany",
       "category": "ai",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8892965002",
+      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Amsterdam, Netherlands",
+      "category": "ai",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47415,19 +47415,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8801844002",
-      "title": "Manager, Delivery Solutions Architects",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Sao Paulo, Brazil",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8801844002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8963506002",
       "title": "Manager, Delivery Solutions Architects",
       "company": "Databricks",
@@ -47437,6 +47424,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963506002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8801844002",
+      "title": "Manager, Delivery Solutions Architects",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Sao Paulo, Brazil",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8801844002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47480,19 +47480,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8716189002",
-      "title": "Manager, Developer Relations - Open Source",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "San Francisco, California",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716189002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8716713002",
       "title": "Manager, Developer Relations - Open Source",
       "company": "Databricks",
@@ -47502,6 +47489,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716713002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8716189002",
+      "title": "Manager, Developer Relations - Open Source",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "San Francisco, California",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716189002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47571,19 +47571,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8476403002",
-      "title": "Manager, Field Engineering - Global Telecommunications",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Remote - Georgia",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8476403002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8755470002",
       "title": "Manager, Field Engineering - Global Telecommunications",
       "company": "Databricks",
@@ -47593,6 +47580,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755470002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8476403002",
+      "title": "Manager, Field Engineering - Global Telecommunications",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Remote - Georgia",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8476403002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47675,15 +47675,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8445817002",
+      "id": "gh-8899736002",
       "title": "Manager, Forward Deployed Engineering",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Sydney, Australia",
+      "location": "Munich, Germany",
       "category": "fde",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8445817002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899736002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47701,15 +47701,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8899736002",
+      "id": "gh-8445817002",
       "title": "Manager, Forward Deployed Engineering",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Munich, Germany",
+      "location": "Sydney, Australia",
       "category": "fde",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8899736002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8445817002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47766,19 +47766,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8906055002",
-      "title": "Named Core Account Executive",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Arizona; California; Seattle, Washington",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8906055002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8766584002",
       "title": "Named Core Account Executive",
       "company": "Databricks",
@@ -47788,6 +47775,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8766584002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8906055002",
+      "title": "Named Core Account Executive",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Arizona; California; Seattle, Washington",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8906055002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47883,15 +47883,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8783602002",
-      "title": "Named Core Account Executive - Thailand",
+      "id": "gh-8968292002",
+      "title": "Named Enterprise Account Executive",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Singapore",
+      "location": "Sydney, Australia",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783602002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968292002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -47905,19 +47905,6 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8536436002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8968292002",
-      "title": "Named Enterprise Account Executive",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Sydney, Australia",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8968292002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -48468,19 +48455,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8884904002",
-      "title": "Senior Engagement Manager, Forward Deployed Engineering",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "London, United Kingdom",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8884904002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8910866002",
       "title": "Senior Engagement Manager, Forward Deployed Engineering",
       "company": "Databricks",
@@ -48490,6 +48464,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8884904002",
+      "title": "Senior Engagement Manager, Forward Deployed Engineering",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "London, United Kingdom",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8884904002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -48598,15 +48585,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8948900002",
+      "id": "gh-8948868002",
       "title": "Senior Manager, AI Forward Deployed Engineering",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Paris, France",
+      "location": "Stockholm, Sweden",
       "category": "fde",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948900002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948868002",
       "updatedAt": "2026-12-04T14:08:43-05:00",
       "source": "Direct ATS"
     },
@@ -48624,19 +48611,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8948868002",
-      "title": "Senior Manager, AI Forward Deployed Engineering",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Stockholm, Sweden",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948868002",
-      "updatedAt": "2026-12-04T14:08:43-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8948870002",
       "title": "Senior Manager, AI Forward Deployed Engineering",
       "company": "Databricks",
@@ -48650,6 +48624,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8948900002",
+      "title": "Senior Manager, AI Forward Deployed Engineering",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Paris, France",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948900002",
+      "updatedAt": "2026-12-04T14:08:43-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8793863002",
       "title": "Senior Manager, AI Forward Deployed Engineering - London",
       "company": "Databricks",
@@ -48659,19 +48646,6 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8793863002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8964086002",
-      "title": "Senior Manager, Capability Engineering & Customer Training, EMEA",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Paris, France",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964086002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -48711,6 +48685,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964095002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8964086002",
+      "title": "Senior Manager, Capability Engineering & Customer Training, EMEA",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Paris, France",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964086002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -48780,19 +48767,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7641390002",
-      "title": "Senior Manager, Infrastructure Data Science",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Mountain View, California",
-      "category": "data",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7641390002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7734812002",
       "title": "Senior Manager, Infrastructure Data Science",
       "company": "Databricks",
@@ -48802,6 +48776,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7734812002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7641390002",
+      "title": "Senior Manager, Infrastructure Data Science",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Mountain View, California",
+      "category": "data",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7641390002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -48923,19 +48910,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-4799387002",
-      "title": "Senior Software Engineer - Backend",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "San Francisco, California",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=4799387002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8029671002",
       "title": "Senior Software Engineer - Backend",
       "company": "Databricks",
@@ -48945,6 +48919,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029671002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-4799387002",
+      "title": "Senior Software Engineer - Backend",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "San Francisco, California",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=4799387002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -48962,15 +48949,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-6779084002",
+      "id": "gh-7477087002",
       "title": "Senior Software Engineer - Backend",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Bellevue, Washington",
+      "location": "Berlin, Germany",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=6779084002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -48988,15 +48975,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7477087002",
+      "id": "gh-6779084002",
       "title": "Senior Software Engineer - Backend",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Berlin, Germany",
+      "location": "Bellevue, Washington",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=6779084002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -49053,19 +49040,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8012809002",
-      "title": "Senior Software Engineer - Database Engine Internals",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Belgrade, Serbia",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012809002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5048461002",
       "title": "Senior Software Engineer - Database Engine Internals",
       "company": "Databricks",
@@ -49079,6 +49053,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8012809002",
+      "title": "Senior Software Engineer - Database Engine Internals",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Belgrade, Serbia",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012809002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8829053002",
       "title": "Senior Software Engineer, Digital Employee Experience",
       "company": "Databricks",
@@ -49088,32 +49075,6 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829053002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-4513122002",
-      "title": "Senior Software Engineer - Distributed Data Systems",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "San Francisco, California",
-      "category": "data",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8012800002",
-      "title": "Senior Software Engineer - Distributed Data Systems",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Belgrade, Serbia",
-      "category": "data",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012800002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -49144,6 +49105,32 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8012800002",
+      "title": "Senior Software Engineer - Distributed Data Systems",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Belgrade, Serbia",
+      "category": "data",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012800002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-4513122002",
+      "title": "Senior Software Engineer - Distributed Data Systems",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "San Francisco, California",
+      "category": "data",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-5445641002",
       "title": "Senior Software Engineer - Fullstack",
       "company": "Databricks",
@@ -49153,6 +49140,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=5445641002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7898766002",
+      "title": "Senior Software Engineer - Fullstack",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Mountain View, California; San Francisco, California",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7898766002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -49170,19 +49170,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8099342002",
-      "title": "Senior Software Engineer - Fullstack",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Vancouver, Canada",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8099342002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-6544403002",
       "title": "Senior Software Engineer - Fullstack",
       "company": "Databricks",
@@ -49196,15 +49183,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7898766002",
+      "id": "gh-8099342002",
       "title": "Senior Software Engineer - Fullstack",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Mountain View, California; San Francisco, California",
+      "location": "Vancouver, Canada",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7898766002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8099342002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -49274,19 +49261,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8905967002",
-      "title": "Senior Solutions Architect - Digital Natives",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Finland",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8905967002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8885049002",
       "title": "Senior Solutions Architect - Digital Natives",
       "company": "Databricks",
@@ -49296,6 +49270,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885049002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8905967002",
+      "title": "Senior Solutions Architect - Digital Natives",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Finland",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8905967002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -49313,6 +49300,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8720251002",
+      "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Paris, France",
+      "category": "data",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720251002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8720254002",
       "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
       "company": "Databricks",
@@ -49322,19 +49322,6 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720254002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8704938002",
-      "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "London, United Kingdom",
-      "category": "data",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -49365,15 +49352,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8720251002",
+      "id": "gh-8704938002",
       "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Paris, France",
+      "location": "London, United Kingdom",
       "category": "data",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720251002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -49391,19 +49378,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8932964002",
-      "title": "Senior Solutions Architect - Lakebase",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Stockholm, Sweden",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932964002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8567991002",
       "title": "Senior Solutions Architect - Lakebase",
       "company": "Databricks",
@@ -49413,6 +49387,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8567991002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8932964002",
+      "title": "Senior Solutions Architect - Lakebase",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Stockholm, Sweden",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932964002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -49612,15 +49599,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8303020002",
+      "id": "gh-7319791002",
       "title": "Senior Staff Software Engineer - Delta",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "London, United Kingdom",
+      "location": "Berlin, Germany",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -49638,6 +49625,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8303015002",
+      "title": "Senior Staff Software Engineer - Delta",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Amsterdam, Netherlands",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8303017002",
       "title": "Senior Staff Software Engineer - Delta",
       "company": "Databricks",
@@ -49651,28 +49651,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7319791002",
+      "id": "gh-8303020002",
       "title": "Senior Staff Software Engineer - Delta",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Berlin, Germany",
+      "location": "London, United Kingdom",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8303015002",
-      "title": "Senior Staff Software Engineer - Delta",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Amsterdam, Netherlands",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -49690,19 +49677,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7274563002",
-      "title": "Senior Staff Software Engineer - IAM",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Mountain View, California",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7274557002",
       "title": "Senior Staff Software Engineer - IAM",
       "company": "Databricks",
@@ -49712,6 +49686,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7274563002",
+      "title": "Senior Staff Software Engineer - IAM",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Mountain View, California",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -49807,19 +49794,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7845320002",
-      "title": "Senior Technical Solutions Engineer (Platform)",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Bengaluru, India",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845320002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8041698002",
       "title": "Senior Technical Solutions Engineer (Platform)",
       "company": "Databricks",
@@ -49829,6 +49803,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8041698002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7845320002",
+      "title": "Senior Technical Solutions Engineer (Platform)",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Bengaluru, India",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7845320002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50041,15 +50028,28 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8885069002",
+      "id": "gh-7896350002",
       "title": "Solutions Architect",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Bengaluru, India",
+      "location": "Mexico City",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885069002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7896350002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8603684002",
+      "title": "Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Auckland, New Zealand",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8603684002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50067,20 +50067,7 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7896350002",
-      "title": "Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Mexico City",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7896350002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8783421002",
+      "id": "gh-8937340002",
       "title": "Solutions Architect",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
@@ -50088,64 +50075,12 @@
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783421002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937340002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8910860002",
-      "title": "Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "British Columbia, Canada",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910860002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8607718002",
-      "title": "Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Seoul, South Korea",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8607718002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8608603002",
-      "title": "Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Munich, Germany",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8608603002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8919008002",
-      "title": "Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Germany; Munich, Germany",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8919008002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-5898477002",
+      "id": "gh-8877962002",
       "title": "Solutions Architect",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
@@ -50153,7 +50088,20 @@
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=5898477002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8877962002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8937350002",
+      "title": "Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Singapore",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937350002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50180,6 +50128,97 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885035002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8437008002",
+      "title": "Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Queensland, Australia",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8437008002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8783421002",
+      "title": "Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Singapore",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783421002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8607718002",
+      "title": "Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Seoul, South Korea",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8607718002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8919008002",
+      "title": "Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Germany; Munich, Germany",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8919008002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8885069002",
+      "title": "Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Bengaluru, India",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885069002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8608603002",
+      "title": "Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Munich, Germany",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8608603002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5898477002",
+      "title": "Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Toronto, Canada",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=5898477002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50223,28 +50262,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8603684002",
+      "id": "gh-8910860002",
       "title": "Solutions Architect",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Auckland, New Zealand",
+      "location": "British Columbia, Canada",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8603684002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8937340002",
-      "title": "Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Singapore",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937340002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910860002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50258,45 +50284,6 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8605160002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8877962002",
-      "title": "Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Toronto, Canada",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8877962002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8437008002",
-      "title": "Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Queensland, Australia",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8437008002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8937350002",
-      "title": "Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Singapore",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937350002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50366,54 +50353,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8569633002",
+      "id": "gh-8755474002",
       "title": "Solutions Architect - Communications, Media, Entertainment and Games",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Remote - Colorado",
+      "location": "Northeast - United States",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8900134002",
-      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Denver, Colorado",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8487768002",
-      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Philadelphia, Pennsylvania",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8755482002",
-      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Remote - Pennsylvania",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50431,15 +50379,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8755474002",
+      "id": "gh-8755482002",
       "title": "Solutions Architect - Communications, Media, Entertainment and Games",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Northeast - United States",
+      "location": "Remote - Pennsylvania",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50453,6 +50401,45 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8569633002",
+      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Remote - Colorado",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8487768002",
+      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Philadelphia, Pennsylvania",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8900134002",
+      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Denver, Colorado",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50509,19 +50496,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8967232002",
-      "title": "Solutions Architect, CustomerLake",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Berlin, Germany; Munich, Germany",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967232002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8927851002",
       "title": "Solutions Architect, CustomerLake",
       "company": "Databricks",
@@ -50531,6 +50505,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927851002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8967226002",
+      "title": "Solutions Architect, CustomerLake",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Paris, France",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50548,15 +50535,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8967226002",
+      "id": "gh-8967232002",
       "title": "Solutions Architect, CustomerLake",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Paris, France",
+      "location": "Berlin, Germany; Munich, Germany",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967232002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50743,19 +50730,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8951414002",
-      "title": "Solutions Architect - Games",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Arizona",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951414002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8951434002",
       "title": "Solutions Architect - Games",
       "company": "Databricks",
@@ -50778,6 +50752,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951419002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8951414002",
+      "title": "Solutions Architect - Games",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Arizona",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951414002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -50821,19 +50808,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8231231002",
-      "title": "Solutions Architect - Healthcare/Life Sciences Team (HLS)",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Remote - California",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8231231002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8085877002",
       "title": "Solutions Architect - Healthcare/Life Sciences Team (HLS)",
       "company": "Databricks",
@@ -50843,6 +50817,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8085877002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8231231002",
+      "title": "Solutions Architect - Healthcare/Life Sciences Team (HLS)",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Remote - California",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8231231002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -51354,19 +51341,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8583353002",
-      "title": "Sr. Delivery Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Tokyo, Japan",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8583353002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8870714002",
       "title": "Sr. Delivery Solutions Architect",
       "company": "Databricks",
@@ -51393,15 +51367,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8922941002",
-      "title": "Sr. Deployment Strategist",
+      "id": "gh-8583353002",
+      "title": "Sr. Delivery Solutions Architect",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Singapore",
-      "category": "fde",
-      "experienceLevel": "senior",
+      "location": "Tokyo, Japan",
+      "category": "engineering",
+      "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922941002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8583353002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -51415,6 +51389,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922951002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8922941002",
+      "title": "Sr. Deployment Strategist",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Singapore",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922941002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -51510,19 +51497,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8885045002",
-      "title": "Sr. Engagement Manager, FDE",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Munich, Germany; Z\u00fcrich, Switzerland",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885045002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8829903002",
       "title": "Sr. Engagement Manager, FDE",
       "company": "Databricks",
@@ -51532,6 +51506,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829903002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8885045002",
+      "title": "Sr. Engagement Manager, FDE",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Munich, Germany; Z\u00fcrich, Switzerland",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885045002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -51614,19 +51601,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8514430002",
-      "title": "Sr. Forward Deployed Engineer",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Western Australia, Australia",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8514430002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8739484002",
       "title": "Sr. Forward Deployed Engineer",
       "company": "Databricks",
@@ -51636,58 +51610,6 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739484002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8657065002",
-      "title": "Sr. Forward Deployed Engineer",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Austin, Texas",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657065002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8739474002",
-      "title": "Sr. Forward Deployed Engineer",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "San Francisco, California",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739474002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8739465002",
-      "title": "Sr. Forward Deployed Engineer",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Remote - Washington D.C.",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739465002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8739458002",
-      "title": "Sr. Forward Deployed Engineer",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Chicago, Illinois",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739458002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -51705,28 +51627,93 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8647743002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
+      "id": "gh-8739465002",
+      "title": "Sr. Forward Deployed Engineer",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Mountain View, California",
+      "location": "Remote - Washington D.C.",
       "category": "fde",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8647743002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739465002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8807081002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
+      "id": "gh-8514430002",
+      "title": "Sr. Forward Deployed Engineer",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "West Coast - United States",
+      "location": "Western Australia, Australia",
       "category": "fde",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8807081002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8514430002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8739474002",
+      "title": "Sr. Forward Deployed Engineer",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "San Francisco, California",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739474002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8657065002",
+      "title": "Sr. Forward Deployed Engineer",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Austin, Texas",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8657065002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8739458002",
+      "title": "Sr. Forward Deployed Engineer",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Chicago, Illinois",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8739458002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8807063002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Seattle, Washington",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8807063002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8807049002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Remote - New York",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8807049002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -51757,54 +51744,28 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8807049002",
+      "id": "gh-8647743002",
       "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Remote - New York",
+      "location": "Mountain View, California",
       "category": "fde",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8807049002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8647743002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8807063002",
+      "id": "gh-8807081002",
       "title": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Seattle, Washington",
+      "location": "West Coast - United States",
       "category": "fde",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8807063002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8592908002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Atlanta, Georgia",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592908002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8592942002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "New York City, New York",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8807081002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -51822,19 +51783,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8592937002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Boston, Massachusetts",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592937002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8592952002",
       "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
       "company": "Databricks",
@@ -51844,32 +51792,6 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592952002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8592938002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Chicago, Illinois",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592938002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8592928002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Dallas, Texas",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -51887,6 +51809,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8592942002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "New York City, New York",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8592939002",
       "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
       "company": "Databricks",
@@ -51900,6 +51835,58 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8592938002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Chicago, Illinois",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592938002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8592937002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Boston, Massachusetts",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592937002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8592928002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Dallas, Texas",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8592908002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Atlanta, Georgia",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592908002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8782216002",
       "title": "Sr. Forward Deployed Engineer - FDE (Fullstack)",
       "company": "Databricks",
@@ -51909,58 +51896,6 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8782216002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8371312002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "New York City, New York",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8371312002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8494144002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Dallas, Texas",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494144002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8494142002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Boston, Massachusetts",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494142002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8494145002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Austin, Texas",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494145002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -51991,6 +51926,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8494145002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Austin, Texas",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494145002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8494143002",
       "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
       "company": "Databricks",
@@ -52004,15 +51952,41 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8341313002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
+      "id": "gh-8494144002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Dallas, Texas",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494144002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8371312002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
       "location": "New York City, New York",
       "category": "fde",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8371312002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8494142002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Boston, Massachusetts",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494142002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -52030,19 +52004,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8494155002",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Philadelphia, Pennsylvania",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494155002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8494154002",
       "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
       "company": "Databricks",
@@ -52052,6 +52013,32 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494154002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8341313002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "New York City, New York",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8494155002",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Philadelphia, Pennsylvania",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494155002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -52147,19 +52134,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8750820002",
-      "title": "Sr. Legal Counsel, International Public Sector Compliance",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Ireland",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8750820002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8959902002",
       "title": "Sr. Legal Counsel, International Public Sector Compliance",
       "company": "Databricks",
@@ -52169,6 +52143,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8959902002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8750820002",
+      "title": "Sr. Legal Counsel, International Public Sector Compliance",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Ireland",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8750820002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -52511,19 +52498,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8326570002",
-      "title": "Sr. Product Manager, Databricks Repos",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Seattle, Washington",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8326570002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8326513002",
       "title": "Sr. Product Manager, Databricks Repos",
       "company": "Databricks",
@@ -52533,6 +52507,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8326513002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8326570002",
+      "title": "Sr. Product Manager, Databricks Repos",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Seattle, Washington",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8326570002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -52875,54 +52862,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8874902002",
+      "id": "gh-8859538002",
       "title": "Sr. Solutions Architect",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Mumbai, India",
+      "location": "San Francisco, California; Seattle, Washington",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874902002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8785045002",
-      "title": "Sr. Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Auckland, New Zealand",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785045002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8537033002",
-      "title": "Sr. Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Queensland, Australia",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8537033002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8789428002",
-      "title": "Sr. Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Singapore",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8789428002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8859538002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -52940,41 +52888,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8959562002",
+      "id": "gh-8874902002",
       "title": "Sr. Solutions Architect",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Melbourne, Australia",
+      "location": "Mumbai, India",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8959562002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8753679002",
-      "title": "Sr. Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Sydney, Australia",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8753679002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8859538002",
-      "title": "Sr. Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "San Francisco, California; Seattle, Washington",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8859538002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874902002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -52992,15 +52914,54 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8927839002",
+      "id": "gh-8959562002",
       "title": "Sr. Solutions Architect",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "United States",
+      "location": "Melbourne, Australia",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927839002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8959562002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8675570002",
+      "title": "Sr. Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Milan, Italy",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8675570002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8789428002",
+      "title": "Sr. Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Singapore",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8789428002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8785045002",
+      "title": "Sr. Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Auckland, New Zealand",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785045002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -53018,15 +52979,41 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8675570002",
+      "id": "gh-8537033002",
       "title": "Sr. Solutions Architect",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Milan, Italy",
+      "location": "Queensland, Australia",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8675570002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8537033002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8753679002",
+      "title": "Sr. Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Sydney, Australia",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8753679002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8927839002",
+      "title": "Sr. Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "United States",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927839002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -53252,32 +53239,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8906869002",
-      "title": "Sr. Solutions Engineer",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Toronto, Canada",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8906869002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8918565002",
-      "title": "Sr. Solutions Engineer",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Chicago, Illinois; Remote - California; Remote - New York; United States",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8925851002",
       "title": "Sr. Solutions Engineer",
       "company": "Databricks",
@@ -53291,6 +53252,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8906869002",
+      "title": "Sr. Solutions Engineer",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Toronto, Canada",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8906869002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8783420002",
       "title": "Sr. Solutions Engineer",
       "company": "Databricks",
@@ -53300,6 +53274,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783420002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8918565002",
+      "title": "Sr. Solutions Engineer",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Chicago, Illinois; Remote - California; Remote - New York; United States",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -53330,19 +53317,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8625656002",
-      "title": "Sr. Specialist Solutions Architect",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Melbourne, Australia; Sydney, Australia",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8625656002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8927382002",
       "title": "Sr. Specialist Solutions Architect",
       "company": "Databricks",
@@ -53352,6 +53326,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927382002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8625656002",
+      "title": "Sr. Specialist Solutions Architect",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Melbourne, Australia; Sydney, Australia",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8625656002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -53486,19 +53473,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8927749002",
-      "title": "Sr. Staff Software Engineer, Agentic Applications",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Mountain View, California",
-      "category": "data",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8635182002",
       "title": "Sr. Staff Software Engineer, Agentic Applications",
       "company": "Databricks",
@@ -53508,6 +53482,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8635182002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8927749002",
+      "title": "Sr. Staff Software Engineer, Agentic Applications",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Mountain View, California",
+      "category": "data",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -53551,19 +53538,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8575248002",
-      "title": "Sr. Staff Software Engineer \u2014 Observability, Insights & Governance",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Mountain View, California; San Francisco, California",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8575251002",
       "title": "Sr. Staff Software Engineer \u2014 Observability, Insights & Governance",
       "company": "Databricks",
@@ -53573,6 +53547,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575251002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8575248002",
+      "title": "Sr. Staff Software Engineer \u2014 Observability, Insights & Governance",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Mountain View, California; San Francisco, California",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -53590,19 +53577,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8524422002",
-      "title": "Sr Staff Strategic Product Operations Manager",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Bellevue, Washington; Seattle, Washington",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8524422002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8524420002",
       "title": "Sr Staff Strategic Product Operations Manager",
       "company": "Databricks",
@@ -53612,6 +53586,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8524420002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8524422002",
+      "title": "Sr Staff Strategic Product Operations Manager",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Bellevue, Washington; Seattle, Washington",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8524422002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -53694,32 +53681,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8950952002",
-      "title": "Sr. Technical Program Manager, FDE",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "USCA",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8950952002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8950954002",
-      "title": "Sr. Technical Program Manager, FDE",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "USCA",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8950954002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8927394002",
       "title": "Sr. Technical Program Manager, FDE",
       "company": "Databricks",
@@ -53742,6 +53703,32 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922954002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8950952002",
+      "title": "Sr. Technical Program Manager, FDE",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "USCA",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8950952002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8950954002",
+      "title": "Sr. Technical Program Manager, FDE",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "USCA",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8950954002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -53889,19 +53876,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8716730002",
-      "title": "Staff Developer Advocate, Open Source \u2014 Omnigent",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Seattle, Washington",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716730002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8716187002",
       "title": "Staff Developer Advocate, Open Source \u2014 Omnigent",
       "company": "Databricks",
@@ -53911,6 +53885,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716187002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8716730002",
+      "title": "Staff Developer Advocate, Open Source \u2014 Omnigent",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Seattle, Washington",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8716730002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -53928,19 +53915,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8653264002",
-      "title": "Staff Forward Deployed Engineer",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Berlin, Germany; Munich, Germany",
-      "category": "fde",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8653264002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8530855002",
       "title": "Staff Forward Deployed Engineer",
       "company": "Databricks",
@@ -53950,6 +53924,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8653264002",
+      "title": "Staff Forward Deployed Engineer",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Berlin, Germany; Munich, Germany",
+      "category": "fde",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8653264002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -53967,19 +53954,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8220836002",
-      "title": "Staff Fullstack Engineer, Agentic Applications",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Mountain View, California",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8220840002",
       "title": "Staff Fullstack Engineer, Agentic Applications",
       "company": "Databricks",
@@ -53989,6 +53963,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8220836002",
+      "title": "Staff Fullstack Engineer, Agentic Applications",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Mountain View, California",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -54136,19 +54123,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7110499002",
-      "title": "Staff Product Manager, Security",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "San Francisco, California",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110499002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7110509002",
       "title": "Staff Product Manager, Security",
       "company": "Databricks",
@@ -54162,15 +54136,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8427954002",
-      "title": "Staff Product Manager, Serverless Workspaces",
+      "id": "gh-7110499002",
+      "title": "Staff Product Manager, Security",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Seattle, Washington",
+      "location": "San Francisco, California",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8427954002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7110499002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -54184,6 +54158,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8420607002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8427954002",
+      "title": "Staff Product Manager, Serverless Workspaces",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Seattle, Washington",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8427954002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -54227,19 +54214,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8841960002",
-      "title": "Staff Security Engineer, Incident Response",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "United States",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8841960002",
-      "updatedAt": "2026-12-04T20:51:24-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8612868002",
       "title": "Staff Security Engineer, Incident Response",
       "company": "Databricks",
@@ -54250,6 +54224,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612868002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8841960002",
+      "title": "Staff Security Engineer, Incident Response",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "United States",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8841960002",
+      "updatedAt": "2026-12-04T20:51:24-05:00",
       "source": "Direct ATS"
     },
     {
@@ -54318,15 +54305,28 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-6544443002",
+      "id": "gh-8029674002",
       "title": "Staff Software Engineer - Backend",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Mountain View, California",
+      "location": "Amsterdam, Netherlands",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544443002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-6779232002",
+      "title": "Staff Software Engineer - Backend",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Seattle, Washington",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=6779232002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -54340,6 +54340,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-6544443002",
+      "title": "Staff Software Engineer - Backend",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Mountain View, California",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544443002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -54366,32 +54379,6 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=5408888002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-6779232002",
-      "title": "Staff Software Engineer - Backend",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Seattle, Washington",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=6779232002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8029674002",
-      "title": "Staff Software Engineer - Backend",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Amsterdam, Netherlands",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -54578,6 +54565,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-6544364002",
+      "title": "Staff Software Engineer - Distributed Data Systems",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Mountain View, California",
+      "category": "data",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-5646855002",
       "title": "Staff Software Engineer - Distributed Data Systems",
       "company": "Databricks",
@@ -54587,19 +54587,6 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=5646855002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-6937001002",
-      "title": "Staff Software Engineer - Distributed Data Systems",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Bellevue, Washington",
-      "category": "data",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=6937001002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -54617,15 +54604,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-6544364002",
+      "id": "gh-6937001002",
       "title": "Staff Software Engineer - Distributed Data Systems",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Mountain View, California",
+      "location": "Bellevue, Washington",
       "category": "data",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=6937001002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -54708,19 +54695,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7994801002",
-      "title": "Staff Software Engineer - IAM",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Mountain View, California",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7994801002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7994790002",
       "title": "Staff Software Engineer - IAM",
       "company": "Databricks",
@@ -54730,6 +54704,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7994790002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7994801002",
+      "title": "Staff Software Engineer - IAM",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Mountain View, California",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7994801002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -55007,19 +54994,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8864285002",
-      "title": "Staff Technical Program Manager- Security",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Bellevue, Washington; Seattle, Washington",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8864285002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8864290002",
       "title": "Staff Technical Program Manager- Security",
       "company": "Databricks",
@@ -55029,6 +55003,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8864290002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8864285002",
+      "title": "Staff Technical Program Manager- Security",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Bellevue, Washington; Seattle, Washington",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8864285002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -55124,6 +55111,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8966755002",
+      "title": "Startup Hunter Account Executive",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Paris, France",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8966755002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8899923002",
       "title": "Startup Hunter Account Executive",
       "company": "Databricks",
@@ -55150,15 +55150,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8966755002",
-      "title": "Startup Hunter Account Executive",
+      "id": "gh-8815165002",
+      "title": "Strategic Account Executive",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Paris, France",
+      "location": "San Francisco, California; United States",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8966755002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8815165002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -55172,19 +55172,6 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929492002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8815165002",
-      "title": "Strategic Account Executive",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "San Francisco, California; United States",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8815165002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -55293,28 +55280,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8883463002",
+      "id": "gh-8895633002",
       "title": "Strategic Core Account Executive",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "Madrid",
+      "location": "United States",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8883463002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8628029002",
-      "title": "Strategic Core Account Executive",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Paris, France",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8895633002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -55332,15 +55306,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8895633002",
+      "id": "gh-8628029002",
       "title": "Strategic Core Account Executive",
       "company": "Databricks",
       "logo": "\ud83d\udd37",
-      "location": "United States",
+      "location": "Paris, France",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8895633002",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -55354,6 +55328,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929498002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8883463002",
+      "title": "Strategic Core Account Executive",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Madrid",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8883463002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -55566,19 +55553,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8644185002",
-      "title": "Strategic DNB Hunter Account Executive (China)",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "China",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8644185002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8585188002",
       "title": "Strategic DNB Hunter Account Executive (China)",
       "company": "Databricks",
@@ -55588,6 +55562,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585188002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8644185002",
+      "title": "Strategic DNB Hunter Account Executive (China)",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "China",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8644185002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
@@ -55696,19 +55683,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8880400002",
-      "title": "Strategic Hunter Account Executive",
-      "company": "Databricks",
-      "logo": "\ud83d\udd37",
-      "location": "Australian Capital Territory, Australia",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8880400002",
-      "updatedAt": "2026-12-04T04:21:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8737167002",
       "title": "Strategic Hunter Account Executive",
       "company": "Databricks",
@@ -55718,6 +55692,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8737167002",
+      "updatedAt": "2026-12-04T04:21:30-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8880400002",
+      "title": "Strategic Hunter Account Executive",
+      "company": "Databricks",
+      "logo": "\ud83d\udd37",
+      "location": "Australian Capital Territory, Australia",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8880400002",
       "updatedAt": "2026-12-04T04:21:30-05:00",
       "source": "Direct ATS"
     },
