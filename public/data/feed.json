@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-12T04:55:53.147557",
-  "totalJobs": 8456,
+  "generatedAt": "2026-12-12T20:21:02.659467",
+  "totalJobs": 8450,
   "jobs": [
     {
       "id": "gh-5456619008",
@@ -82,19 +82,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5391313008",
-      "title": "Account Executive, Startups",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "Dublin, IE",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5400138008",
       "title": "Account Executive, Startups",
       "company": "Anthropic",
@@ -104,6 +91,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5400138008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5391313008",
+      "title": "Account Executive, Startups",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "Dublin, IE",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -355,32 +355,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5450798008",
-      "title": "Applied AI Architect",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "Sydney, Australia",
-      "category": "ai",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-5476577008",
-      "title": "Applied AI Architect",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "Seoul, South Korea",
-      "category": "ai",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5424310008",
       "title": "Applied AI Architect",
       "company": "Anthropic",
@@ -403,6 +377,32 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5450798008",
+      "title": "Applied AI Architect",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "Sydney, Australia",
+      "category": "ai",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5476577008",
+      "title": "Applied AI Architect",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "Seoul, South Korea",
+      "category": "ai",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -680,28 +680,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5432583008",
+      "id": "gh-5426933008",
       "title": "Applied AI Architect, Partnerships",
       "company": "Anthropic",
       "logo": "\ud83e\udde0",
-      "location": "London, UK",
+      "location": "Munich, Germany",
       "category": "ai",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-5472677008",
-      "title": "Applied AI Architect, Partnerships",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "Sydney, Australia",
-      "category": "ai",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -719,15 +706,28 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5426933008",
+      "id": "gh-5472677008",
       "title": "Applied AI Architect, Partnerships",
       "company": "Anthropic",
       "logo": "\ud83e\udde0",
-      "location": "Munich, Germany",
+      "location": "Sydney, Australia",
       "category": "ai",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5432583008",
+      "title": "Applied AI Architect, Partnerships",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "London, UK",
+      "category": "ai",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -1876,19 +1876,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5391102008",
-      "title": "Customer Success Manager",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "London, UK",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5391102008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5391112008",
       "title": "Customer Success Manager",
       "company": "Anthropic",
@@ -1911,6 +1898,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5456491008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5391102008",
+      "title": "Customer Success Manager",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "London, UK",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5391102008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -3124,15 +3124,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5433843008",
+      "id": "gh-5358090008",
       "title": "Finance & Strategy, Deal Strategy",
       "company": "Anthropic",
       "logo": "\ud83e\udde0",
-      "location": "London, UK",
+      "location": "San Francisco, CA | New York City, NY",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5433843008",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -3150,15 +3150,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5358090008",
+      "id": "gh-5433843008",
       "title": "Finance & Strategy, Deal Strategy",
       "company": "Anthropic",
       "logo": "\ud83e\udde0",
-      "location": "San Francisco, CA | New York City, NY",
+      "location": "London, UK",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5358090008",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5433843008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -3228,32 +3228,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5391016008",
-      "title": "Forward Deployed Engineer",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "Munich, Germany",
-      "category": "fde",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-5302966008",
-      "title": "Forward Deployed Engineer",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-      "category": "fde",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5423029008",
       "title": "Forward Deployed Engineer",
       "company": "Anthropic",
@@ -3267,6 +3241,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-5391016008",
+      "title": "Forward Deployed Engineer",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "Munich, Germany",
+      "category": "fde",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-5391021008",
       "title": "Forward Deployed Engineer",
       "company": "Anthropic",
@@ -3276,6 +3263,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5302966008",
+      "title": "Forward Deployed Engineer",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "category": "fde",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -3384,19 +3384,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5079916008",
-      "title": "Growth Account Executive, Startups",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "New York City, NY; San Francisco, CA",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5079916008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5440799008",
       "title": "Growth Account Executive, Startups",
       "company": "Anthropic",
@@ -3406,6 +3393,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5440799008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5079916008",
+      "title": "Growth Account Executive, Startups",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "New York City, NY; San Francisco, CA",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5079916008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -3878,19 +3878,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5507996008",
-      "title": "International Policy Lead, Technical Government Partnerships",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "San Francisco, CA",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5507996008",
-      "updatedAt": "2026-12-11T16:41:13-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5506885008",
       "title": "International Policy Lead, Technical Government Partnerships",
       "company": "Anthropic",
@@ -3901,6 +3888,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5506885008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5507996008",
+      "title": "International Policy Lead, Technical Government Partnerships",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "San Francisco, CA",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5507996008",
+      "updatedAt": "2026-12-11T16:41:13-05:00",
       "source": "Direct ATS"
     },
     {
@@ -4138,6 +4138,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-5474013008",
+      "title": "Manager, Account Executive",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "Seoul, South Korea",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5474013008",
+      "updatedAt": "2026-12-12T08:05:25-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-5391356008",
       "title": "Manager, Account Executive",
       "company": "Anthropic",
@@ -4177,19 +4190,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5480986008",
-      "title": "Manager, Applied AI Architect",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "Seoul, South Korea",
-      "category": "ai",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5480986008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5443331008",
       "title": "Manager, Applied AI Architect",
       "company": "Anthropic",
@@ -4199,6 +4199,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5443331008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5480986008",
+      "title": "Manager, Applied AI Architect",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "Seoul, South Korea",
+      "category": "ai",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5480986008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -4398,6 +4411,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-5099753008",
+      "title": "Manager, Forward Deployed Engineering",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "New York City, NY",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5099753008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-5471721008",
       "title": "Manager, Forward Deployed Engineering",
       "company": "Anthropic",
@@ -4407,19 +4433,6 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-5385634008",
-      "title": "Manager, Forward Deployed Engineering",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "London, UK",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -4437,15 +4450,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5099753008",
+      "id": "gh-5385634008",
       "title": "Manager, Forward Deployed Engineering",
       "company": "Anthropic",
       "logo": "\ud83e\udde0",
-      "location": "New York City, NY",
+      "location": "London, UK",
       "category": "fde",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5099753008",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -4710,19 +4723,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5498169008",
-      "title": "Office Experience Coordinator - Distributed Offices",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "Dublin, IE",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5498169008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5498173008",
       "title": "Office Experience Coordinator - Distributed Offices",
       "company": "Anthropic",
@@ -4732,6 +4732,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5498173008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5498169008",
+      "title": "Office Experience Coordinator - Distributed Offices",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "Dublin, IE",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5498169008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -5685,15 +5698,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5460519008",
+      "id": "gh-5460521008",
       "title": "Regional Research Economist, Economic Research",
       "company": "Anthropic",
       "logo": "\ud83e\udde0",
-      "location": "Seoul, South Korea",
+      "location": "Tokyo, Japan",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -5724,19 +5737,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5460524008",
-      "title": "Regional Research Economist, Economic Research",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "Bangalore, India",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5460515008",
       "title": "Regional Research Economist, Economic Research",
       "company": "Anthropic",
@@ -5750,15 +5750,28 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5460521008",
+      "id": "gh-5460519008",
       "title": "Regional Research Economist, Economic Research",
       "company": "Anthropic",
       "logo": "\ud83e\udde0",
-      "location": "Tokyo, Japan",
+      "location": "Seoul, South Korea",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5460519008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5460524008",
+      "title": "Regional Research Economist, Economic Research",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "Bangalore, India",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -5867,19 +5880,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5463598008",
-      "title": "Research Engineer, Cybersecurity RL (Reinforcement Learning)",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "San Francisco, CA | New York City, NY",
-      "category": "ai",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5463598008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5412334008",
       "title": "Research Engineer, Cybersecurity RL (Reinforcement Learning)",
       "company": "Anthropic",
@@ -5889,6 +5889,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5412334008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5463598008",
+      "title": "Research Engineer, Cybersecurity RL (Reinforcement Learning)",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "San Francisco, CA | New York City, NY",
+      "category": "ai",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5463598008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -5971,19 +5984,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5198074008",
-      "title": "Research Engineer, Machine Learning (RL Velocity)",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "London, UK",
-      "category": "ai",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5198108008",
       "title": "Research Engineer, Machine Learning (RL Velocity)",
       "company": "Anthropic",
@@ -5993,6 +5993,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198108008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5198074008",
+      "title": "Research Engineer, Machine Learning (RL Velocity)",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "London, UK",
+      "category": "ai",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -6543,19 +6556,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5474013008",
-      "title": "Sales Director",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "Seoul, South Korea",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5474013008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5391499008",
       "title": "Sales Lead, Canada Public Sector",
       "company": "Anthropic",
@@ -7011,19 +7011,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5400160008",
-      "title": "Software Engineer, Business Technology",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "London, UK",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5400160008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5400153008",
       "title": "Software Engineer, Business Technology",
       "company": "Anthropic",
@@ -7033,6 +7020,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5400153008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5400160008",
+      "title": "Software Engineer, Business Technology",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "London, UK",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5400160008",
       "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
@@ -7895,19 +7895,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-5505465008",
-      "title": "Staff+ Software Engineer, Multi-Agent Systems",
-      "company": "Anthropic",
-      "logo": "\ud83e\udde0",
-      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-      "category": "ai",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
-      "updatedAt": "2026-12-10T15:06:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-5508560008",
       "title": "Staff+ Software Engineer, Multi-Agent Systems",
       "company": "Anthropic",
@@ -7918,6 +7905,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5508560008",
       "updatedAt": "2026-12-11T04:21:49-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-5505465008",
+      "title": "Staff+ Software Engineer, Multi-Agent Systems",
+      "company": "Anthropic",
+      "logo": "\ud83e\udde0",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "category": "ai",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
+      "updatedAt": "2026-12-10T15:06:58-05:00",
       "source": "Direct ATS"
     },
     {
@@ -13134,19 +13134,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8412983",
-      "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "SF, NYC",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8412983",
-      "updatedAt": "2026-12-08T18:59:13-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8412977",
       "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
       "company": "Stripe",
@@ -13157,6 +13144,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8412977",
       "updatedAt": "2026-12-08T18:59:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8412983",
+      "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "SF, NYC",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8412983",
+      "updatedAt": "2026-12-08T18:59:13-05:00",
       "source": "Direct ATS"
     },
     {
@@ -13394,19 +13394,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8190042",
-      "title": "Account Executive, Product Sales, Metronome",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "US-NYC",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8190042",
-      "updatedAt": "2026-11-19T12:12:25-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8154295",
       "title": "Account Executive, Product Sales, Metronome",
       "company": "Stripe",
@@ -13417,6 +13404,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8154295",
       "updatedAt": "2026-11-19T12:12:24-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8190042",
+      "title": "Account Executive, Product Sales, Metronome",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "US-NYC",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8190042",
+      "updatedAt": "2026-11-19T12:12:25-05:00",
       "source": "Direct ATS"
     },
     {
@@ -13875,15 +13875,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8304836",
+      "id": "gh-8267839",
       "title": "Account Executive, Velocity Platforms (Hunter)",
       "company": "Stripe",
       "logo": "\ud83d\udcb3",
-      "location": "New York, NY",
+      "location": "Chicago, IL; New York, NY; San Francisco, CA",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8304836",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8267839",
       "updatedAt": "2026-11-19T12:12:29-05:00",
       "source": "Direct ATS"
     },
@@ -13901,6 +13901,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8304836",
+      "title": "Account Executive, Velocity Platforms (Hunter)",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "New York, NY",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8304836",
+      "updatedAt": "2026-11-19T12:12:29-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8267841",
       "title": "Account Executive, Velocity Platforms (Hunter)",
       "company": "Stripe",
@@ -13910,19 +13923,6 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8267841",
-      "updatedAt": "2026-11-19T12:12:29-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8267839",
-      "title": "Account Executive, Velocity Platforms (Hunter)",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Chicago, IL; New York, NY; San Francisco, CA",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8267839",
       "updatedAt": "2026-11-19T12:12:29-05:00",
       "source": "Direct ATS"
     },
@@ -14031,19 +14031,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8442867",
-      "title": "Administrative Coordinator",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Dublin, IE",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8442867",
-      "updatedAt": "2026-12-03T15:05:37-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8435332",
       "title": "Administrative Coordinator",
       "company": "Stripe",
@@ -14054,6 +14041,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8435332",
       "updatedAt": "2026-12-03T10:51:23-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8442867",
+      "title": "Administrative Coordinator",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Dublin, IE",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8442867",
+      "updatedAt": "2026-12-03T15:05:37-05:00",
       "source": "Direct ATS"
     },
     {
@@ -14252,19 +14252,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7292520",
-      "title": "Backend Engineer, Developer & End-user Experience Platform",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7292520",
-      "updatedAt": "2026-11-19T12:09:50-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7476555",
       "title": "Backend Engineer, Developer & End-user Experience Platform",
       "company": "Stripe",
@@ -14275,6 +14262,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=7476555",
       "updatedAt": "2026-11-19T12:12:20-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7292520",
+      "title": "Backend Engineer, Developer & End-user Experience Platform",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7292520",
+      "updatedAt": "2026-11-19T12:09:50-05:00",
       "source": "Direct ATS"
     },
     {
@@ -14655,6 +14655,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8352148",
+      "title": "Customer Success Manager",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Sydney",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8352148",
+      "updatedAt": "2026-11-19T12:10:22-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-6558993",
       "title": "Customer Success Manager",
       "company": "Stripe",
@@ -14678,19 +14691,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8465140",
       "updatedAt": "2026-12-09T11:38:02-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8352148",
-      "title": "Customer Success Manager",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Sydney",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8352148",
-      "updatedAt": "2026-11-19T12:10:22-05:00",
       "source": "Direct ATS"
     },
     {
@@ -14811,19 +14811,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8194287",
-      "title": "Data Analyst, Intern",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Toronto",
-      "category": "data",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8194287",
-      "updatedAt": "2026-11-19T12:10:05-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8194291",
       "title": "Data Analyst, Intern",
       "company": "Stripe",
@@ -14834,6 +14821,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8194291",
       "updatedAt": "2026-11-19T12:12:26-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8194287",
+      "title": "Data Analyst, Intern",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Toronto",
+      "category": "data",
+      "experienceLevel": "entry",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8194287",
+      "updatedAt": "2026-11-19T12:10:05-05:00",
       "source": "Direct ATS"
     },
     {
@@ -14876,19 +14876,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8387820",
-      "title": "Deal Pricing",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "US-Remote",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8387820",
-      "updatedAt": "2026-11-30T10:37:37-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7998031",
       "title": "Deal Pricing",
       "company": "Stripe",
@@ -14899,6 +14886,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=7998031",
       "updatedAt": "2026-11-19T12:09:55-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8387820",
+      "title": "Deal Pricing",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "US-Remote",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8387820",
+      "updatedAt": "2026-11-30T10:37:37-05:00",
       "source": "Direct ATS"
     },
     {
@@ -15357,19 +15357,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8330789",
-      "title": "Enterprise Account Executive - Grower",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Auckland, New Zealand",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8330789",
-      "updatedAt": "2026-12-08T03:31:10-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8336023",
       "title": "Enterprise Account Executive - Grower",
       "company": "Stripe",
@@ -15380,6 +15367,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8336023",
       "updatedAt": "2026-11-19T12:10:20-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8330789",
+      "title": "Enterprise Account Executive - Grower",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Auckland, New Zealand",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8330789",
+      "updatedAt": "2026-12-08T03:31:10-05:00",
       "source": "Direct ATS"
     },
     {
@@ -15812,19 +15812,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8195058",
-      "title": "Fraud Strategist",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Singapore",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8195058",
-      "updatedAt": "2026-11-19T12:10:05-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8112448",
       "title": "Fraud Strategist",
       "company": "Stripe",
@@ -15835,6 +15822,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8112448",
       "updatedAt": "2026-11-19T12:12:23-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8195058",
+      "title": "Fraud Strategist",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Singapore",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8195058",
+      "updatedAt": "2026-11-19T12:10:05-05:00",
       "source": "Direct ATS"
     },
     {
@@ -15929,19 +15929,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8214618",
-      "title": "Full Stack Engineer, Enterprise Engineering",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "N/A",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8214618",
-      "updatedAt": "2026-11-19T12:12:27-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8214616",
       "title": "Full Stack Engineer, Enterprise Engineering",
       "company": "Stripe",
@@ -15952,6 +15939,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8214616",
       "updatedAt": "2026-11-19T12:10:07-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8214618",
+      "title": "Full Stack Engineer, Enterprise Engineering",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "N/A",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8214618",
+      "updatedAt": "2026-11-19T12:12:27-05:00",
       "source": "Direct ATS"
     },
     {
@@ -16056,19 +16056,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8358044",
       "updatedAt": "2026-11-19T12:12:31-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8175669",
-      "title": "Global Head of Specialist Solutions Architecture, Revenue Suite",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "USA",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8175669",
-      "updatedAt": "2026-11-19T12:12:25-05:00",
       "source": "Direct ATS"
     },
     {
@@ -16787,19 +16774,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8186445",
-      "title": "Integration Reliability Engineer, Technical Operations",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Singapore",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8186445",
-      "updatedAt": "2026-11-19T12:10:04-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8360332",
       "title": "Integration Reliability Engineer, Technical Operations",
       "company": "Stripe",
@@ -16810,6 +16784,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8360332",
       "updatedAt": "2026-11-19T12:10:23-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8186445",
+      "title": "Integration Reliability Engineer, Technical Operations",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Singapore",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8186445",
+      "updatedAt": "2026-11-19T12:10:04-05:00",
       "source": "Direct ATS"
     },
     {
@@ -16891,19 +16878,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8368638",
-      "title": "Large User Sales Managers, Platform Partnerships",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "New York, NY; Chicago, IL or San Francisco, CA",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8368638",
-      "updatedAt": "2026-11-19T12:12:32-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8209647",
       "title": "Large User Sales Managers, Platform Partnerships",
       "company": "Stripe",
@@ -16914,6 +16888,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8209647",
       "updatedAt": "2026-11-19T12:12:26-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8368638",
+      "title": "Large User Sales Managers, Platform Partnerships",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "New York, NY; Chicago, IL or San Francisco, CA",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8368638",
+      "updatedAt": "2026-11-19T12:12:32-05:00",
       "source": "Direct ATS"
     },
     {
@@ -17229,19 +17216,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8152136",
-      "title": "Manager, Technical Account Management",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "San Francisco or Seattle",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8152136",
-      "updatedAt": "2026-11-19T12:12:24-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8154304",
       "title": "Manager, Technical Account Management",
       "company": "Stripe",
@@ -17252,6 +17226,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8154304",
       "updatedAt": "2026-11-19T12:10:00-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8152136",
+      "title": "Manager, Technical Account Management",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "San Francisco or Seattle",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8152136",
+      "updatedAt": "2026-11-19T12:12:24-05:00",
       "source": "Direct ATS"
     },
     {
@@ -17476,19 +17463,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8352485",
-      "title": "Operations Associate, Financial Crimes (AML Investigations)",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Bengaluru",
-      "category": "engineering",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8352485",
-      "updatedAt": "2026-12-07T00:56:25-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8014995",
       "title": "Operations Associate, Financial Crimes (AML Investigations)",
       "company": "Stripe",
@@ -17499,6 +17473,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8014995",
       "updatedAt": "2026-11-19T12:09:56-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8352485",
+      "title": "Operations Associate, Financial Crimes (AML Investigations)",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Bengaluru",
+      "category": "engineering",
+      "experienceLevel": "entry",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8352485",
+      "updatedAt": "2026-12-07T00:56:25-05:00",
       "source": "Direct ATS"
     },
     {
@@ -17616,19 +17603,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8165267",
       "updatedAt": "2026-12-02T13:51:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8267519",
-      "title": "Partner Development Manager- Alliances & Channels",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "London",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8267519",
-      "updatedAt": "2026-11-19T12:22:55-05:00",
       "source": "Direct ATS"
     },
     {
@@ -17775,19 +17749,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7554002",
-      "title": "Payments Fraud Investigator",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Ireland",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7554002",
-      "updatedAt": "2026-12-11T07:40:10-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8329721",
       "title": "Payments Fraud Investigator",
       "company": "Stripe",
@@ -17798,6 +17759,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8329721",
       "updatedAt": "2026-12-04T12:17:51-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7554002",
+      "title": "Payments Fraud Investigator",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Ireland",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7554002",
+      "updatedAt": "2026-12-11T07:40:10-05:00",
       "source": "Direct ATS"
     },
     {
@@ -17853,19 +17827,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7866374",
-      "title": "People Consultant",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Chicago",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7866374",
-      "updatedAt": "2026-11-19T12:12:20-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8439340",
       "title": "People Consultant",
       "company": "Stripe",
@@ -17876,6 +17837,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8439340",
       "updatedAt": "2026-12-02T17:03:46-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7866374",
+      "title": "People Consultant",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Chicago",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7866374",
+      "updatedAt": "2026-11-19T12:12:20-05:00",
       "source": "Direct ATS"
     },
     {
@@ -17983,19 +17957,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8194283",
-      "title": "PhD Data Scientist, Intern",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "New York, Seattle, South San Francisco HQ",
-      "category": "data",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8194283",
-      "updatedAt": "2026-11-19T12:12:26-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8194285",
       "title": "PhD Data Scientist, Intern",
       "company": "Stripe",
@@ -18009,16 +17970,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8328662",
-      "title": "PhD Machine Learning Engineer, Intern",
+      "id": "gh-8194283",
+      "title": "PhD Data Scientist, Intern",
       "company": "Stripe",
       "logo": "\ud83d\udcb3",
-      "location": "San Francisco, New York City, Seattle",
-      "category": "ai",
+      "location": "New York, Seattle, South San Francisco HQ",
+      "category": "data",
       "experienceLevel": "entry",
       "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8328662",
-      "updatedAt": "2026-11-19T12:12:30-05:00",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8194283",
+      "updatedAt": "2026-11-19T12:12:26-05:00",
       "source": "Direct ATS"
     },
     {
@@ -18032,6 +17993,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8328664",
       "updatedAt": "2026-11-19T12:10:19-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8328662",
+      "title": "PhD Machine Learning Engineer, Intern",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "San Francisco, New York City, Seattle",
+      "category": "ai",
+      "experienceLevel": "entry",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8328662",
+      "updatedAt": "2026-11-19T12:12:30-05:00",
       "source": "Direct ATS"
     },
     {
@@ -18893,19 +18867,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8337362",
-      "title": "Recruiting Scheduler",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "New York",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8337362",
-      "updatedAt": "2026-11-19T12:12:31-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8301264",
       "title": "Recruiting Scheduler",
       "company": "Stripe",
@@ -18916,6 +18877,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8301264",
       "updatedAt": "2026-11-30T13:47:43-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8337362",
+      "title": "Recruiting Scheduler",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "New York",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8337362",
+      "updatedAt": "2026-11-19T12:12:31-05:00",
       "source": "Direct ATS"
     },
     {
@@ -19244,19 +19218,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8326189",
-      "title": "Sales Manager, Billing",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8326189",
-      "updatedAt": "2026-11-23T15:26:32-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8156998",
       "title": "Sales Manager, Billing",
       "company": "Stripe",
@@ -19267,6 +19228,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8156998",
       "updatedAt": "2026-11-23T15:26:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8326189",
+      "title": "Sales Manager, Billing",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8326189",
+      "updatedAt": "2026-11-23T15:26:32-05:00",
       "source": "Direct ATS"
     },
     {
@@ -19504,19 +19478,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8288879",
-      "title": "SDC Recruiter",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Bangalore",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8288879",
-      "updatedAt": "2026-11-25T05:37:07-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8237526",
       "title": "SDC Recruiter",
       "company": "Stripe",
@@ -19527,6 +19488,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8237526",
       "updatedAt": "2026-11-19T12:10:09-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8288879",
+      "title": "SDC Recruiter",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Bangalore",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8288879",
+      "updatedAt": "2026-11-25T05:37:07-05:00",
       "source": "Direct ATS"
     },
     {
@@ -19556,19 +19530,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8209307",
-      "title": "Security Engineer, Bridge",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Luxembourg",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8209307",
-      "updatedAt": "2026-11-19T12:10:06-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7776179",
       "title": "Security Engineer, Bridge",
       "company": "Stripe",
@@ -19579,6 +19540,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=7776179",
       "updatedAt": "2026-11-19T12:12:20-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8209307",
+      "title": "Security Engineer, Bridge",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Luxembourg",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8209307",
+      "updatedAt": "2026-11-19T12:10:06-05:00",
       "source": "Direct ATS"
     },
     {
@@ -19998,6 +19972,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8202299",
+      "title": "Software Engineer, New Grad",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Taiwan",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8202299",
+      "updatedAt": "2026-11-19T12:10:06-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8128744",
       "title": "Software Engineer, New Grad",
       "company": "Stripe",
@@ -20008,6 +19995,32 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8128744",
       "updatedAt": "2026-11-19T12:12:23-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8130922",
+      "title": "Software Engineer, New Grad",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Bucharest",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8130922",
+      "updatedAt": "2026-11-19T12:09:59-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8130881",
+      "title": "Software Engineer, New Grad",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Dublin",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8130881",
+      "updatedAt": "2026-11-19T12:09:59-05:00",
       "source": "Direct ATS"
     },
     {
@@ -20034,45 +20047,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8130876",
       "updatedAt": "2026-12-06T13:56:36-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8130881",
-      "title": "Software Engineer, New Grad",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Dublin",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8130881",
-      "updatedAt": "2026-11-19T12:09:59-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8202299",
-      "title": "Software Engineer, New Grad",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Taiwan",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8202299",
-      "updatedAt": "2026-11-19T12:10:06-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8130922",
-      "title": "Software Engineer, New Grad",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Bucharest",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8130922",
-      "updatedAt": "2026-11-19T12:09:59-05:00",
       "source": "Direct ATS"
     },
     {
@@ -20232,19 +20206,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8089353",
-      "title": "Software Engineer, Vulnerability Management",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "US - Remote",
-      "category": "data",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8089353",
-      "updatedAt": "2026-11-19T12:12:22-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8384567",
       "title": "Software Engineer, Vulnerability Management",
       "company": "Stripe",
@@ -20255,6 +20216,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8384567",
       "updatedAt": "2026-12-07T14:38:10-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8089353",
+      "title": "Software Engineer, Vulnerability Management",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "US - Remote",
+      "category": "data",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8089353",
+      "updatedAt": "2026-11-19T12:12:22-05:00",
       "source": "Direct ATS"
     },
     {
@@ -20687,19 +20661,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8090244",
-      "title": "Specialist Solutions Architect, Tax",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Chicago, Atlanta, Remote",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8090244",
-      "updatedAt": "2026-11-19T12:12:23-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8331459",
       "title": "Specialist Solutions Architect, Tax",
       "company": "Stripe",
@@ -20710,6 +20671,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8331459",
       "updatedAt": "2026-12-02T12:20:00-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8090244",
+      "title": "Specialist Solutions Architect, Tax",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Chicago, Atlanta, Remote",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8090244",
+      "updatedAt": "2026-11-19T12:12:23-05:00",
       "source": "Direct ATS"
     },
     {
@@ -21142,15 +21116,28 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8356916",
+      "id": "gh-8356917",
       "title": "Staff Security Engineer, Abuse Control",
       "company": "Stripe",
       "logo": "\ud83d\udcb3",
-      "location": "Berlin",
+      "location": "Barcelona",
       "category": "data",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8356916",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8356917",
+      "updatedAt": "2026-11-19T12:10:03-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8174963",
+      "title": "Staff Security Engineer, Abuse Control",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Dublin",
+      "category": "data",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8174963",
       "updatedAt": "2026-11-19T12:10:03-05:00",
       "source": "Direct ATS"
     },
@@ -21181,28 +21168,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8356917",
+      "id": "gh-8356916",
       "title": "Staff Security Engineer, Abuse Control",
       "company": "Stripe",
       "logo": "\ud83d\udcb3",
-      "location": "Barcelona",
+      "location": "Berlin",
       "category": "data",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8356917",
-      "updatedAt": "2026-11-19T12:10:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8174963",
-      "title": "Staff Security Engineer, Abuse Control",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Dublin",
-      "category": "data",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8174963",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8356916",
       "updatedAt": "2026-11-19T12:10:03-05:00",
       "source": "Direct ATS"
     },
@@ -21493,19 +21467,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8326579",
-      "title": "Strategy and Analytics Business Partner",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Dublin, Ireland",
-      "category": "data",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8326579",
-      "updatedAt": "2026-12-08T12:19:16-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7813411",
       "title": "Strategy and Analytics Business Partner",
       "company": "Stripe",
@@ -21516,6 +21477,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=7813411",
       "updatedAt": "2026-11-19T12:09:52-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8326579",
+      "title": "Strategy and Analytics Business Partner",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Dublin, Ireland",
+      "category": "data",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8326579",
+      "updatedAt": "2026-12-08T12:19:16-05:00",
       "source": "Direct ATS"
     },
     {
@@ -21818,32 +21792,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7917880",
-      "title": "Technical Solutions Engineer",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Remote - US",
-      "category": "fde",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7917880",
-      "updatedAt": "2026-11-19T12:12:20-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-7377101",
-      "title": "Technical Solutions Engineer",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Seattle, WA, Remote-US",
-      "category": "fde",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7377101",
-      "updatedAt": "2026-11-19T12:12:19-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7919030",
       "title": "Technical Solutions Engineer",
       "company": "Stripe",
@@ -21867,6 +21815,32 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8368656",
       "updatedAt": "2026-11-19T12:10:23-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7377101",
+      "title": "Technical Solutions Engineer",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Seattle, WA, Remote-US",
+      "category": "fde",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7377101",
+      "updatedAt": "2026-11-19T12:12:19-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7917880",
+      "title": "Technical Solutions Engineer",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Remote - US",
+      "category": "fde",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7917880",
+      "updatedAt": "2026-11-19T12:12:20-05:00",
       "source": "Direct ATS"
     },
     {
@@ -27339,7 +27313,7 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://careers.datadoghq.com/detail/8469403/?gh_jid=8469403",
-      "updatedAt": "2026-12-11T17:28:29-05:00",
+      "updatedAt": "2026-12-12T06:01:18-05:00",
       "source": "Direct ATS"
     },
     {
@@ -29605,19 +29579,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8288902",
-      "title": "Business Development Representative",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8415455",
       "title": "Business Development Representative",
       "company": "Cloudflare",
@@ -29627,6 +29588,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8415455?gh_jid=8415455",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8288902",
+      "title": "Business Development Representative",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -30060,19 +30034,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8311164",
-      "title": "Customer Security Compliance Specialist",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8311164?gh_jid=8311164",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8188498",
       "title": "Customer Solutions Strategy Lead",
       "company": "Cloudflare",
@@ -30255,19 +30216,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8180715",
-      "title": "Digital Natives Account Executive",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8180715?gh_jid=8180715",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7735836",
       "title": "Digital Natives Account Executive",
       "company": "Cloudflare",
@@ -30277,6 +30225,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/7735836?gh_jid=7735836",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8180715",
+      "title": "Digital Natives Account Executive",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8180715?gh_jid=8180715",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -30294,19 +30255,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8444213",
-      "title": "Director, Growth Sales (AI & Digital Natives)",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "ai",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8444213?gh_jid=8444213",
-      "updatedAt": "2026-12-07T22:28:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8383781",
       "title": "Director, Growth Sales (AI & Digital Natives)",
       "company": "Cloudflare",
@@ -30317,6 +30265,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8383781?gh_jid=8383781",
       "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8444213",
+      "title": "Director, Growth Sales (AI & Digital Natives)",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "ai",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8444213?gh_jid=8444213",
+      "updatedAt": "2026-12-07T22:28:03-05:00",
       "source": "Direct ATS"
     },
     {
@@ -30489,6 +30450,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8417964",
+      "title": "Enterprise Account Executive",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Distributed",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417964?gh_jid=8417964",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8417981",
       "title": "Enterprise Account Executive",
       "company": "Cloudflare",
@@ -30498,6 +30472,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417981?gh_jid=8417981",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8417977",
+      "title": "Enterprise Account Executive",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Distributed",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -30515,28 +30502,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8417977",
+      "id": "gh-8417967",
       "title": "Enterprise Account Executive",
       "company": "Cloudflare",
       "logo": "\u2601\ufe0f",
-      "location": "Distributed",
+      "location": "Hybrid",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417977?gh_jid=8417977",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8417964",
-      "title": "Enterprise Account Executive",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Distributed",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417964?gh_jid=8417964",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -30550,19 +30524,6 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417984?gh_jid=8417984",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8417967",
-      "title": "Enterprise Account Executive",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -30645,19 +30606,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8411710",
-      "title": "Events Manager, Developer Platform",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8402416",
       "title": "Events Manager, Developer Platform",
       "company": "Cloudflare",
@@ -30667,6 +30615,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8402416?gh_jid=8402416",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8411710",
+      "title": "Events Manager, Developer Platform",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -31035,19 +30996,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8387744",
-      "title": "Manager, Customer Engineering (China)",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8387744?gh_jid=8387744",
-      "updatedAt": "2026-12-06T09:12:00-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8413081",
       "title": "Manager, Customer Engineer, Japan",
       "company": "Cloudflare",
@@ -31347,19 +31295,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8418860",
-      "title": "Network Engineer",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8418860?gh_jid=8418860",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8418607",
       "title": "Network Engineer",
       "company": "Cloudflare",
@@ -31373,15 +31308,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8311376",
-      "title": "Network Operations Engineer",
+      "id": "gh-8418860",
+      "title": "Network Engineer",
       "company": "Cloudflare",
       "logo": "\u2601\ufe0f",
       "location": "Hybrid",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8311376?gh_jid=8311376",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8418860?gh_jid=8418860",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -31395,6 +31330,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8311366?gh_jid=8311366",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8311376",
+      "title": "Network Operations Engineer",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8311376?gh_jid=8311376",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -31490,19 +31438,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8462535",
-      "title": "People Operations Specialist",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "In-Office",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8462535?gh_jid=8462535",
-      "updatedAt": "2026-12-10T05:05:43-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8354692",
       "title": "People Operations Specialist",
       "company": "Cloudflare",
@@ -31513,6 +31448,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8354692?gh_jid=8354692",
       "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8462535",
+      "title": "People Operations Specialist",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "In-Office",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8462535?gh_jid=8462535",
+      "updatedAt": "2026-12-10T05:05:43-05:00",
       "source": "Direct ATS"
     },
     {
@@ -32595,19 +32543,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8392921",
-      "title": "Senior Customer Engineer, Digital Natives",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8392921?gh_jid=8392921",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8441875",
       "title": "Senior Customer Engineer, Digital Natives",
       "company": "Cloudflare",
@@ -32617,6 +32552,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8441875?gh_jid=8441875",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8392921",
+      "title": "Senior Customer Engineer, Digital Natives",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8392921?gh_jid=8392921",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -32751,19 +32699,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8357683",
-      "title": "Senior Customer Engineer, Majors - NE",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8357683?gh_jid=8357683",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8300941",
       "title": "Senior Customer Engineer, Majors - NE",
       "company": "Cloudflare",
@@ -32773,6 +32708,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8300941?gh_jid=8300941",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8357683",
+      "title": "Senior Customer Engineer, Majors - NE",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8357683?gh_jid=8357683",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -33440,6 +33388,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8385867",
+      "title": "Senior Forward Deployed Engineer",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8173707",
       "title": "Senior Forward Deployed Engineer",
       "company": "Cloudflare",
@@ -33449,19 +33410,6 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8265704",
-      "title": "Senior Forward Deployed Engineer",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8265704?gh_jid=8265704",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -33479,7 +33427,7 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8385867",
+      "id": "gh-8265704",
       "title": "Senior Forward Deployed Engineer",
       "company": "Cloudflare",
       "logo": "\u2601\ufe0f",
@@ -33487,7 +33435,7 @@
       "category": "fde",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8265704?gh_jid=8265704",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -35325,15 +35273,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8255561",
-      "title": "Senior Technical Program Manager",
+      "id": "gh-7774534",
+      "title": "Senior Territory Account Executive",
       "company": "Cloudflare",
       "logo": "\u2601\ufe0f",
       "location": "Hybrid",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8255561?gh_jid=8255561",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/7774534?gh_jid=7774534",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -35347,19 +35295,6 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8358480?gh_jid=8358480",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-7774534",
-      "title": "Senior Territory Account Executive",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/7774534?gh_jid=7774534",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -40768,7 +40703,7 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7870876",
-      "updatedAt": "2026-12-08T14:28:38-05:00",
+      "updatedAt": "2026-12-12T04:10:26-05:00",
       "source": "Direct ATS"
     },
     {
@@ -42666,7 +42601,7 @@
       "experienceLevel": "entry",
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/airtable/jobs/8905022002",
-      "updatedAt": "2026-11-20T11:56:16-05:00",
+      "updatedAt": "2026-12-12T05:01:13-05:00",
       "source": "Direct ATS"
     },
     {
@@ -45695,7 +45630,7 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://careers.roblox.com/jobs/8315153?gh_jid=8315153",
-      "updatedAt": "2026-12-11T18:11:56-05:00",
+      "updatedAt": "2026-12-12T14:38:52-05:00",
       "source": "Direct ATS"
     },
     {
@@ -65871,7 +65806,7 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5236282007?gh_jid=5236282007",
-      "updatedAt": "2026-12-11T17:32:28-05:00",
+      "updatedAt": "2026-12-12T14:20:59-05:00",
       "source": "Direct ATS"
     },
     {
@@ -91091,7 +91026,7 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5312100007?gh_jid=5312100007",
-      "updatedAt": "2026-12-11T17:32:28-05:00",
+      "updatedAt": "2026-12-12T14:23:21-05:00",
       "source": "Direct ATS"
     },
     {
@@ -102093,19 +102028,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8213285",
-      "title": "Senior Director, Commercial Operations",
-      "company": "Monzo Bank",
-      "logo": "\ud83c\udfe6",
-      "location": "London",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/monzo/jobs/8213285",
-      "updatedAt": "2026-11-30T08:29:51-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8330467",
       "title": "Senior Director of Global Tax",
       "company": "Monzo Bank",
@@ -102340,19 +102262,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8392560",
-      "title": "Staff Backend Engineer",
-      "company": "Monzo Bank",
-      "logo": "\ud83c\udfe6",
-      "location": "London",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/monzo/jobs/8392560",
-      "updatedAt": "2026-11-27T11:51:46-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-6656228",
       "title": "Staff Backend Engineer",
       "company": "Monzo Bank",
@@ -102363,6 +102272,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://job-boards.greenhouse.io/monzo/jobs/6656228",
       "updatedAt": "2026-11-03T06:35:51-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8392560",
+      "title": "Staff Backend Engineer",
+      "company": "Monzo Bank",
+      "logo": "\ud83c\udfe6",
+      "location": "London",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://job-boards.greenhouse.io/monzo/jobs/8392560",
+      "updatedAt": "2026-11-27T11:51:46-05:00",
       "source": "Direct ATS"
     },
     {
@@ -102726,7 +102648,7 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8203072003",
-      "updatedAt": "2026-11-24T03:03:01-05:00",
+      "updatedAt": "2026-12-12T03:00:24-05:00",
       "source": "Direct ATS"
     },
     {
@@ -103922,7 +103844,7 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=8215115003",
-      "updatedAt": "2026-11-26T08:24:17-05:00",
+      "updatedAt": "2026-12-12T03:00:32-05:00",
       "source": "Direct ATS"
     },
     {
