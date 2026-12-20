@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-19T22:41:56.076886",
-  "totalJobs": 8411,
+  "generatedAt": "2026-12-20T01:36:37.613469",
+  "totalJobs": 8412,
   "jobs": [
     {
       "id": "gh-4461450008",
@@ -43333,6 +43333,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8473879",
+      "title": "General Manager, India",
+      "company": "Roblox",
+      "logo": "\ud83c\udfae",
+      "location": "Gurugram, Haryana, India",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://careers.roblox.com/jobs/8473879?gh_jid=8473879",
+      "updatedAt": "2026-12-19T20:11:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-7736682",
       "title": "Global Developer Engagement Representative, Part-Time, Contractor",
       "company": "Roblox",
@@ -44295,19 +44308,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8338120",
-      "title": "Quality Analyst",
-      "company": "Roblox",
-      "logo": "\ud83c\udfae",
-      "location": "Gurugram, Haryana, India",
-      "category": "data",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://careers.roblox.com/jobs/8338120?gh_jid=8338120",
-      "updatedAt": "2026-12-01T02:34:43-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8443993",
       "title": "Quality Analyst",
       "company": "Roblox",
@@ -44318,6 +44318,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://careers.roblox.com/jobs/8443993?gh_jid=8443993",
       "updatedAt": "2026-12-18T02:14:04-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8338120",
+      "title": "Quality Analyst",
+      "company": "Roblox",
+      "logo": "\ud83c\udfae",
+      "location": "Gurugram, Haryana, India",
+      "category": "data",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://careers.roblox.com/jobs/8338120?gh_jid=8338120",
+      "updatedAt": "2026-12-01T02:34:43-05:00",
       "source": "Direct ATS"
     },
     {
