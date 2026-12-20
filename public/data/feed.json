@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-20T13:59:16.407570",
-  "totalJobs": 8406,
+  "generatedAt": "2026-12-20T18:11:58.508510",
+  "totalJobs": 8400,
   "jobs": [
     {
       "id": "gh-4461450008",
@@ -12458,19 +12458,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8138044",
-      "title": "Account Executive, AI Sales",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "San Francisco, CA",
-      "category": "ai",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8138044",
-      "updatedAt": "2026-12-15T17:31:45-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8332467",
       "title": "Account Executive, AI Sales",
       "company": "Stripe",
@@ -12481,6 +12468,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8332467",
       "updatedAt": "2026-12-15T17:31:50-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8138044",
+      "title": "Account Executive, AI Sales",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "San Francisco, CA",
+      "category": "ai",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8138044",
+      "updatedAt": "2026-12-15T17:31:45-05:00",
       "source": "Direct ATS"
     },
     {
@@ -12692,19 +12692,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7930343",
-      "title": "Account Executive, Enterprise - Hunter",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "US-SF, US-Seattle, US-West-Remote",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7930343",
-      "updatedAt": "2026-12-15T17:31:43-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8110261",
       "title": "Account Executive, Enterprise - Hunter",
       "company": "Stripe",
@@ -12715,6 +12702,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8110261",
       "updatedAt": "2026-12-15T17:31:44-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7930343",
+      "title": "Account Executive, Enterprise - Hunter",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "US-SF, US-Seattle, US-West-Remote",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7930343",
+      "updatedAt": "2026-12-15T17:31:43-05:00",
       "source": "Direct ATS"
     },
     {
@@ -13628,19 +13628,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8330808",
-      "title": "Account Executive, SMB Hunter",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Sydney Or Mebourne",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8330808",
-      "updatedAt": "2026-12-15T17:30:29-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8287918",
       "title": "Account Executive, SMB Hunter",
       "company": "Stripe",
@@ -13651,6 +13638,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8287918",
       "updatedAt": "2026-12-15T17:31:49-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8330808",
+      "title": "Account Executive, SMB Hunter",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Sydney Or Mebourne",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8330808",
+      "updatedAt": "2026-12-15T17:30:29-05:00",
       "source": "Direct ATS"
     },
     {
@@ -13914,6 +13914,32 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8267841",
+      "title": "Account Executive, Velocity Platforms (Hunter)",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Chicago, IL",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8267841",
+      "updatedAt": "2026-12-15T17:31:48-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8267839",
+      "title": "Account Executive, Velocity Platforms (Hunter)",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Chicago, IL; New York, NY; San Francisco, CA",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8267839",
+      "updatedAt": "2026-12-15T17:31:48-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8304836",
       "title": "Account Executive, Velocity Platforms (Hunter)",
       "company": "Stripe",
@@ -13936,32 +13962,6 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8304841",
-      "updatedAt": "2026-12-15T17:31:48-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8267839",
-      "title": "Account Executive, Velocity Platforms (Hunter)",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Chicago, IL; New York, NY; San Francisco, CA",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8267839",
-      "updatedAt": "2026-12-15T17:31:48-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8267841",
-      "title": "Account Executive, Velocity Platforms (Hunter)",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Chicago, IL",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8267841",
       "updatedAt": "2026-12-15T17:31:48-05:00",
       "source": "Direct ATS"
     },
@@ -14603,19 +14603,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-6558993",
-      "title": "Customer Success Manager",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Chicago, IL; Atlanta, GA",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=6558993",
-      "updatedAt": "2026-12-15T17:31:41-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8352148",
       "title": "Customer Success Manager",
       "company": "Stripe",
@@ -14639,6 +14626,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8465140",
       "updatedAt": "2026-12-15T17:30:37-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-6558993",
+      "title": "Customer Success Manager",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Chicago, IL; Atlanta, GA",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=6558993",
+      "updatedAt": "2026-12-15T17:31:41-05:00",
       "source": "Direct ATS"
     },
     {
@@ -14681,19 +14681,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8469387",
-      "title": "Customer Success Manager (French-speaking)",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "London",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8469387",
-      "updatedAt": "2026-12-15T17:30:37-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8469389",
       "title": "Customer Success Manager (French-speaking)",
       "company": "Stripe",
@@ -14703,6 +14690,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8469389",
+      "updatedAt": "2026-12-15T17:30:37-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8469387",
+      "title": "Customer Success Manager (French-speaking)",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "London",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8469387",
       "updatedAt": "2026-12-15T17:30:37-05:00",
       "source": "Direct ATS"
     },
@@ -14733,19 +14733,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8237366",
-      "title": "Customer Success Manager, Revenue Suite",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Chicago",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8237366",
-      "updatedAt": "2026-12-16T14:11:32-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8052814",
       "title": "Customer Success Manager, Revenue Suite",
       "company": "Stripe",
@@ -14756,6 +14743,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8052814",
       "updatedAt": "2026-12-15T17:31:44-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8237366",
+      "title": "Customer Success Manager, Revenue Suite",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Chicago",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8237366",
+      "updatedAt": "2026-12-16T14:11:32-05:00",
       "source": "Direct ATS"
     },
     {
@@ -14798,19 +14798,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8194287",
-      "title": "Data Analyst, Intern",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Toronto",
-      "category": "data",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8194287",
-      "updatedAt": "2026-12-15T17:30:22-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8194291",
       "title": "Data Analyst, Intern",
       "company": "Stripe",
@@ -14821,6 +14808,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8194291",
       "updatedAt": "2026-12-15T17:31:47-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8194287",
+      "title": "Data Analyst, Intern",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Toronto",
+      "category": "data",
+      "experienceLevel": "entry",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8194287",
+      "updatedAt": "2026-12-15T17:30:22-05:00",
       "source": "Direct ATS"
     },
     {
@@ -14863,19 +14863,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8387820",
-      "title": "Deal Pricing",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "US-Remote",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8387820",
-      "updatedAt": "2026-12-15T17:31:51-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7998031",
       "title": "Deal Pricing",
       "company": "Stripe",
@@ -14886,6 +14873,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=7998031",
       "updatedAt": "2026-12-15T17:30:13-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8387820",
+      "title": "Deal Pricing",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "US-Remote",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8387820",
+      "updatedAt": "2026-12-15T17:31:51-05:00",
       "source": "Direct ATS"
     },
     {
@@ -15396,19 +15396,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8330789",
-      "title": "Enterprise Account Executive - Grower",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Auckland, New Zealand",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8330789",
-      "updatedAt": "2026-12-15T17:30:29-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8336023",
       "title": "Enterprise Account Executive - Grower",
       "company": "Stripe",
@@ -15418,6 +15405,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8336023",
+      "updatedAt": "2026-12-15T17:30:29-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8330789",
+      "title": "Enterprise Account Executive - Grower",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Auckland, New Zealand",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8330789",
       "updatedAt": "2026-12-15T17:30:29-05:00",
       "source": "Direct ATS"
     },
@@ -16787,19 +16787,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8338849",
-      "title": "Integration Engineer, Metronome",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "London",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8338849",
-      "updatedAt": "2026-12-15T17:30:30-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8080454",
       "title": "Integration Engineer, Metronome",
       "company": "Stripe",
@@ -16810,6 +16797,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8080454",
       "updatedAt": "2026-12-15T17:31:44-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8338849",
+      "title": "Integration Engineer, Metronome",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "London",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8338849",
+      "updatedAt": "2026-12-15T17:30:30-05:00",
       "source": "Direct ATS"
     },
     {
@@ -17047,19 +17047,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-6209187",
-      "title": "Legal Entity Controller",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Bangalore",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=6209187",
-      "updatedAt": "2026-12-15T17:30:01-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8364864",
       "title": "Legal Entity Controller",
       "company": "Stripe",
@@ -17070,6 +17057,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8364864",
       "updatedAt": "2026-12-15T17:30:32-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-6209187",
+      "title": "Legal Entity Controller",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Bangalore",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=6209187",
+      "updatedAt": "2026-12-15T17:30:01-05:00",
       "source": "Direct ATS"
     },
     {
@@ -18126,19 +18126,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8194285",
-      "title": "PhD Data Scientist, Intern",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Toronto",
-      "category": "data",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8194285",
-      "updatedAt": "2026-12-15T17:30:22-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8194283",
       "title": "PhD Data Scientist, Intern",
       "company": "Stripe",
@@ -18152,16 +18139,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8328664",
-      "title": "PhD Machine Learning Engineer, Intern",
+      "id": "gh-8194285",
+      "title": "PhD Data Scientist, Intern",
       "company": "Stripe",
       "logo": "\ud83d\udcb3",
       "location": "Toronto",
-      "category": "ai",
+      "category": "data",
       "experienceLevel": "entry",
       "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8328664",
-      "updatedAt": "2026-12-15T17:30:29-05:00",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8194285",
+      "updatedAt": "2026-12-15T17:30:22-05:00",
       "source": "Direct ATS"
     },
     {
@@ -18175,6 +18162,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8328662",
       "updatedAt": "2026-12-15T17:31:50-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8328664",
+      "title": "PhD Machine Learning Engineer, Intern",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Toronto",
+      "category": "ai",
+      "experienceLevel": "entry",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8328664",
+      "updatedAt": "2026-12-15T17:30:29-05:00",
       "source": "Direct ATS"
     },
     {
@@ -18344,19 +18344,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8260290",
       "updatedAt": "2026-12-15T17:31:48-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8303870",
-      "title": "Product/Design Recruiter",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Chicago, Atlanta, US-Remote, Toro",
-      "category": "product",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8303870",
-      "updatedAt": "2026-12-15T17:31:49-05:00",
       "source": "Direct ATS"
     },
     {
@@ -18594,19 +18581,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8384780",
-      "title": "Product Manager, Payment Methods, EMEA",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "London",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8384780",
-      "updatedAt": "2026-12-15T17:30:32-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8406995",
       "title": "Product Manager, Payment Methods, EMEA",
       "company": "Stripe",
@@ -18616,6 +18590,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8406995",
+      "updatedAt": "2026-12-15T17:30:32-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8384780",
+      "title": "Product Manager, Payment Methods, EMEA",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "London",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8384780",
       "updatedAt": "2026-12-15T17:30:32-05:00",
       "source": "Direct ATS"
     },
@@ -19114,19 +19101,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8210218",
-      "title": "Renewals Specialist",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Chicago",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8210218",
-      "updatedAt": "2026-12-15T17:31:47-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8432344",
       "title": "Renewals Specialist",
       "company": "Stripe",
@@ -19137,6 +19111,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8432344",
       "updatedAt": "2026-12-15T17:30:35-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8210218",
+      "title": "Renewals Specialist",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Chicago",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8210218",
+      "updatedAt": "2026-12-15T17:31:47-05:00",
       "source": "Direct ATS"
     },
     {
@@ -19660,19 +19647,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8237526",
-      "title": "SDC Recruiter",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Bengaluru",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8237526",
-      "updatedAt": "2026-12-15T17:30:24-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8288879",
       "title": "SDC Recruiter",
       "company": "Stripe",
@@ -19683,6 +19657,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8288879",
       "updatedAt": "2026-12-15T17:30:27-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8237526",
+      "title": "SDC Recruiter",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Bengaluru",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8237526",
+      "updatedAt": "2026-12-15T17:30:24-05:00",
       "source": "Direct ATS"
     },
     {
@@ -19855,19 +19842,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8273741",
-      "title": "Senior Staff Product Manager, Risk",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "London",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8273741",
-      "updatedAt": "2026-12-15T17:30:25-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8264005",
       "title": "Senior Staff Product Manager, Risk",
       "company": "Stripe",
@@ -19877,6 +19851,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8264005",
+      "updatedAt": "2026-12-15T17:30:25-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8273741",
+      "title": "Senior Staff Product Manager, Risk",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "London",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8273741",
       "updatedAt": "2026-12-15T17:30:25-05:00",
       "source": "Direct ATS"
     },
@@ -20063,19 +20050,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8130805",
-      "title": "Software Engineer, Intern (Summer)",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Toronto",
-      "category": "engineering",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8130805",
-      "updatedAt": "2026-12-15T17:30:16-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8128745",
       "title": "Software Engineer, Intern (Summer)",
       "company": "Stripe",
@@ -20086,6 +20060,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8128745",
       "updatedAt": "2026-12-15T17:31:45-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8130805",
+      "title": "Software Engineer, Intern (Summer)",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Toronto",
+      "category": "engineering",
+      "experienceLevel": "entry",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8130805",
+      "updatedAt": "2026-12-15T17:30:16-05:00",
       "source": "Direct ATS"
     },
     {
@@ -20141,19 +20128,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8202299",
-      "title": "Software Engineer, New Grad",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Taiwan",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8202299",
-      "updatedAt": "2026-12-15T17:30:22-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8130881",
       "title": "Software Engineer, New Grad",
       "company": "Stripe",
@@ -20164,6 +20138,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8130881",
       "updatedAt": "2026-12-15T17:30:17-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8130876",
+      "title": "Software Engineer, New Grad",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Bangalore",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8130876",
+      "updatedAt": "2026-12-15T17:30:16-05:00",
       "source": "Direct ATS"
     },
     {
@@ -20193,16 +20180,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8130876",
+      "id": "gh-8202299",
       "title": "Software Engineer, New Grad",
       "company": "Stripe",
       "logo": "\ud83d\udcb3",
-      "location": "Bangalore",
+      "location": "Taiwan",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8130876",
-      "updatedAt": "2026-12-15T17:30:16-05:00",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8202299",
+      "updatedAt": "2026-12-15T17:30:22-05:00",
       "source": "Direct ATS"
     },
     {
@@ -20349,19 +20336,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8089353",
-      "title": "Software Engineer, Vulnerability Management",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "US - Remote",
-      "category": "data",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8089353",
-      "updatedAt": "2026-12-15T17:31:44-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8384567",
       "title": "Software Engineer, Vulnerability Management",
       "company": "Stripe",
@@ -20372,6 +20346,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8384567",
       "updatedAt": "2026-12-15T17:31:51-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8089353",
+      "title": "Software Engineer, Vulnerability Management",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "US - Remote",
+      "category": "data",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8089353",
+      "updatedAt": "2026-12-15T17:31:44-05:00",
       "source": "Direct ATS"
     },
     {
@@ -20765,19 +20752,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8331459",
-      "title": "Specialist Solutions Architect, Tax",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "AMER",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8331459",
-      "updatedAt": "2026-12-15T17:30:29-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8090244",
       "title": "Specialist Solutions Architect, Tax",
       "company": "Stripe",
@@ -20788,6 +20762,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8090244",
       "updatedAt": "2026-12-15T17:31:44-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8331459",
+      "title": "Specialist Solutions Architect, Tax",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "AMER",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8331459",
+      "updatedAt": "2026-12-15T17:30:29-05:00",
       "source": "Direct ATS"
     },
     {
@@ -21246,41 +21233,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8174963",
+      "id": "gh-8356917",
       "title": "Staff Security Engineer, Abuse Control",
       "company": "Stripe",
       "logo": "\ud83d\udcb3",
-      "location": "Dublin",
+      "location": "Barcelona",
       "category": "data",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8174963",
-      "updatedAt": "2026-12-15T17:30:20-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8211180",
-      "title": "Staff Security Engineer, Abuse Control",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "London",
-      "category": "data",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8211180",
-      "updatedAt": "2026-12-15T17:30:20-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8356912",
-      "title": "Staff Security Engineer, Abuse Control",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Bucharest",
-      "category": "data",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8356912",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8356917",
       "updatedAt": "2026-12-15T17:30:20-05:00",
       "source": "Direct ATS"
     },
@@ -21298,15 +21259,41 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8356917",
+      "id": "gh-8356912",
       "title": "Staff Security Engineer, Abuse Control",
       "company": "Stripe",
       "logo": "\ud83d\udcb3",
-      "location": "Barcelona",
+      "location": "Bucharest",
       "category": "data",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8356917",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8356912",
+      "updatedAt": "2026-12-15T17:30:20-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8211180",
+      "title": "Staff Security Engineer, Abuse Control",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "London",
+      "category": "data",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8211180",
+      "updatedAt": "2026-12-15T17:30:20-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8174963",
+      "title": "Staff Security Engineer, Abuse Control",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Dublin",
+      "category": "data",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8174963",
       "updatedAt": "2026-12-15T17:30:20-05:00",
       "source": "Direct ATS"
     },
@@ -21597,19 +21584,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8326579",
-      "title": "Strategy and Analytics Business Partner",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Dublin, Ireland",
-      "category": "data",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8326579",
-      "updatedAt": "2026-12-15T17:30:29-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7813411",
       "title": "Strategy and Analytics Business Partner",
       "company": "Stripe",
@@ -21620,6 +21594,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=7813411",
       "updatedAt": "2026-12-15T17:30:08-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8326579",
+      "title": "Strategy and Analytics Business Partner",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Dublin, Ireland",
+      "category": "data",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8326579",
+      "updatedAt": "2026-12-15T17:30:29-05:00",
       "source": "Direct ATS"
     },
     {
@@ -21922,19 +21909,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-7917880",
-      "title": "Technical Solutions Engineer",
-      "company": "Stripe",
-      "logo": "\ud83d\udcb3",
-      "location": "Remote - US",
-      "category": "fde",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7917880",
-      "updatedAt": "2026-12-15T17:31:43-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7919030",
       "title": "Technical Solutions Engineer",
       "company": "Stripe",
@@ -21958,6 +21932,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8368656",
       "updatedAt": "2026-12-15T17:30:32-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-7917880",
+      "title": "Technical Solutions Engineer",
+      "company": "Stripe",
+      "logo": "\ud83d\udcb3",
+      "location": "Remote - US",
+      "category": "fde",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7917880",
+      "updatedAt": "2026-12-15T17:31:43-05:00",
       "source": "Direct ATS"
     },
     {
@@ -46709,7 +46696,7 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8742059002",
-      "updatedAt": "2026-12-15T19:32:15-05:00",
+      "updatedAt": "2026-12-20T10:23:12-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93162,19 +93149,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8987131002",
-      "title": "Account Executive, Mid Market",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8987131002?gh_jid=8987131002",
-      "updatedAt": "2026-12-15T12:51:22-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8987139002",
       "title": "Account Executive, Mid Market",
       "company": "Brex",
@@ -93198,6 +93172,32 @@
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8987132002?gh_jid=8987132002",
       "updatedAt": "2026-12-15T12:51:48-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8987131002",
+      "title": "Account Executive, Mid Market",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8987131002?gh_jid=8987131002",
+      "updatedAt": "2026-12-15T12:51:22-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8950778002",
+      "title": "Accounting Partnerships Manager",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "New York, New York, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8950778002?gh_jid=8950778002",
+      "updatedAt": "2026-12-01T11:17:59-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93227,19 +93227,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8950778002",
-      "title": "Accounting Partnerships Manager",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8950778002?gh_jid=8950778002",
-      "updatedAt": "2026-12-01T11:17:59-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8606885002",
       "title": "AI Engineer, Ecosystem",
       "company": "Brex",
@@ -93266,19 +93253,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8968987002",
-      "title": "Banking Specialist",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8968987002?gh_jid=8968987002",
-      "updatedAt": "2026-12-03T16:19:09-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8968986002",
       "title": "Banking Specialist",
       "company": "Brex",
@@ -93292,16 +93266,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8932572002",
-      "title": "Brand Design Manager, Growth",
+      "id": "gh-8968987002",
+      "title": "Banking Specialist",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "New York, New York, United States",
-      "category": "product",
-      "experienceLevel": "senior",
+      "category": "engineering",
+      "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8932572002?gh_jid=8932572002",
-      "updatedAt": "2026-12-01T11:18:04-05:00",
+      "applyUrl": "https://www.brex.com/careers/8968987002?gh_jid=8968987002",
+      "updatedAt": "2026-12-03T16:19:09-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93314,6 +93288,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8920564002?gh_jid=8920564002",
+      "updatedAt": "2026-12-01T11:18:04-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8932572002",
+      "title": "Brand Design Manager, Growth",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "New York, New York, United States",
+      "category": "product",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8932572002?gh_jid=8932572002",
       "updatedAt": "2026-12-01T11:18:04-05:00",
       "source": "Direct ATS"
     },
@@ -93383,6 +93370,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8918259002",
+      "title": "Commercial Account Executive",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "San Francisco, California, United States",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8918259002?gh_jid=8918259002",
+      "updatedAt": "2026-12-01T11:18:04-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8918263002",
       "title": "Commercial Account Executive",
       "company": "Brex",
@@ -93422,16 +93422,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8918259002",
-      "title": "Commercial Account Executive",
+      "id": "gh-8993707002",
+      "title": "Commercial Counsel",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "San Francisco, California, United States",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8918259002?gh_jid=8918259002",
-      "updatedAt": "2026-12-01T11:18:04-05:00",
+      "applyUrl": "https://www.brex.com/careers/8993707002?gh_jid=8993707002",
+      "updatedAt": "2026-12-18T17:51:01-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93448,16 +93448,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8993707002",
-      "title": "Commercial Counsel",
+      "id": "gh-8983403002",
+      "title": "Commissions Analyst",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "engineering",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "data",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8993707002?gh_jid=8993707002",
-      "updatedAt": "2026-12-18T17:51:01-05:00",
+      "applyUrl": "https://www.brex.com/careers/8983403002?gh_jid=8983403002",
+      "updatedAt": "2026-12-18T12:00:16-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93487,19 +93487,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8983403002",
-      "title": "Commissions Analyst",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
-      "category": "data",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8983403002?gh_jid=8983403002",
-      "updatedAt": "2026-12-18T12:00:16-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8983338002",
       "title": "Commissions Analyst",
       "company": "Brex",
@@ -93510,6 +93497,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8983338002?gh_jid=8983338002",
       "updatedAt": "2026-12-18T12:00:00-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8957150002",
+      "title": "Corporate Paralegal",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "San Francisco, California, United States",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8957150002?gh_jid=8957150002",
+      "updatedAt": "2026-12-01T11:18:06-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93526,15 +93526,41 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8957150002",
-      "title": "Corporate Paralegal",
+      "id": "gh-8957629002",
+      "title": "Credit Policy & Governance Associate",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
+      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
       "category": "engineering",
-      "experienceLevel": "mid",
+      "experienceLevel": "entry",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8957150002?gh_jid=8957150002",
+      "applyUrl": "https://www.brex.com/careers/8957629002?gh_jid=8957629002",
+      "updatedAt": "2026-12-01T11:18:06-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8957627002",
+      "title": "Credit Policy & Governance Associate",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "engineering",
+      "experienceLevel": "entry",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8957627002?gh_jid=8957627002",
+      "updatedAt": "2026-12-01T11:18:06-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8957626002",
+      "title": "Credit Policy & Governance Associate",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "entry",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8957626002?gh_jid=8957626002",
       "updatedAt": "2026-12-01T11:18:06-05:00",
       "source": "Direct ATS"
     },
@@ -93565,42 +93591,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8957626002",
-      "title": "Credit Policy & Governance Associate",
+      "id": "gh-8949361002",
+      "title": "Customer Marketing Manager",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
+      "location": "San Francisco, California, United States",
       "category": "engineering",
-      "experienceLevel": "entry",
+      "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8957626002?gh_jid=8957626002",
-      "updatedAt": "2026-12-01T11:18:06-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8957627002",
-      "title": "Credit Policy & Governance Associate",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
-      "category": "engineering",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8957627002?gh_jid=8957627002",
-      "updatedAt": "2026-12-01T11:18:06-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8957629002",
-      "title": "Credit Policy & Governance Associate",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
-      "category": "engineering",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8957629002?gh_jid=8957629002",
-      "updatedAt": "2026-12-01T11:18:06-05:00",
+      "applyUrl": "https://www.brex.com/careers/8949361002?gh_jid=8949361002",
+      "updatedAt": "2026-12-02T18:44:36-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93617,16 +93617,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8949361002",
-      "title": "Customer Marketing Manager",
+      "id": "gh-8735070002",
+      "title": "Data Scientist II, Applied ML",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
+      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
+      "category": "ai",
+      "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8949361002?gh_jid=8949361002",
-      "updatedAt": "2026-12-02T18:44:36-05:00",
+      "applyUrl": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
+      "updatedAt": "2026-12-01T11:18:01-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93643,16 +93643,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8735070002",
-      "title": "Data Scientist II, Applied ML",
+      "id": "gh-8938895002",
+      "title": "Director, Enterprise Sales",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
-      "category": "ai",
-      "experienceLevel": "mid",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8735070002?gh_jid=8735070002",
-      "updatedAt": "2026-12-01T11:18:01-05:00",
+      "applyUrl": "https://www.brex.com/careers/8938895002?gh_jid=8938895002",
+      "updatedAt": "2026-12-01T11:18:05-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93665,19 +93665,6 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8938894002?gh_jid=8938894002",
-      "updatedAt": "2026-12-01T11:18:05-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8938895002",
-      "title": "Director, Enterprise Sales",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8938895002?gh_jid=8938895002",
       "updatedAt": "2026-12-01T11:18:05-05:00",
       "source": "Direct ATS"
     },
@@ -93708,19 +93695,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8981481002",
-      "title": "Director, Fraud Risk & Operations",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8981481002?gh_jid=8981481002",
-      "updatedAt": "2026-12-10T13:51:23-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8981468002",
       "title": "Director, Fraud Risk & Operations",
       "company": "Brex",
@@ -93734,16 +93708,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8935085002",
-      "title": "Director, Head of Private Equity",
+      "id": "gh-8981481002",
+      "title": "Director, Fraud Risk & Operations",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
+      "location": "New York, New York, United States",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8935085002?gh_jid=8935085002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
+      "applyUrl": "https://www.brex.com/careers/8981481002?gh_jid=8981481002",
+      "updatedAt": "2026-12-10T13:51:23-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93773,16 +93747,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8994202002",
-      "title": "Director, Partnership Revenue Operations",
+      "id": "gh-8935085002",
+      "title": "Director, Head of Private Equity",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
+      "location": "San Francisco, California, United States",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8994202002?gh_jid=8994202002",
-      "updatedAt": "2026-12-18T18:28:21-05:00",
+      "applyUrl": "https://www.brex.com/careers/8935085002?gh_jid=8935085002",
+      "updatedAt": "2026-12-01T11:18:03-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93812,29 +93786,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8914951002",
-      "title": "Director, Performance Marketing",
+      "id": "gh-8994202002",
+      "title": "Director, Partnership Revenue Operations",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "Seattle, Washington, United States",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8914951002?gh_jid=8914951002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8914953002",
-      "title": "Director, Performance Marketing",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8914953002?gh_jid=8914953002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
+      "applyUrl": "https://www.brex.com/careers/8994202002?gh_jid=8994202002",
+      "updatedAt": "2026-12-18T18:28:21-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93864,6 +93825,45 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8914953002",
+      "title": "Director, Performance Marketing",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8914953002?gh_jid=8914953002",
+      "updatedAt": "2026-12-01T11:18:03-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8914951002",
+      "title": "Director, Performance Marketing",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8914951002?gh_jid=8914951002",
+      "updatedAt": "2026-12-01T11:18:03-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8865086002",
+      "title": "Director, Revenue Operations",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8865086002?gh_jid=8865086002",
+      "updatedAt": "2026-12-01T11:18:01-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8716927002",
       "title": "Director, Revenue Operations",
       "company": "Brex",
@@ -93890,16 +93890,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8865086002",
-      "title": "Director, Revenue Operations",
+      "id": "gh-8974425002",
+      "title": "Director, Web",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
+      "location": "New York, New York, United States",
+      "category": "product",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8865086002?gh_jid=8865086002",
-      "updatedAt": "2026-12-01T11:18:01-05:00",
+      "applyUrl": "https://www.brex.com/careers/8974425002?gh_jid=8974425002",
+      "updatedAt": "2026-12-07T11:58:07-05:00",
       "source": "Direct ATS"
     },
     {
@@ -93916,19 +93916,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8974425002",
-      "title": "Director, Web",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "product",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8974425002?gh_jid=8974425002",
-      "updatedAt": "2026-12-07T11:58:07-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8958834002",
       "title": "Embedded Implementation Consultant",
       "company": "Brex",
@@ -93942,19 +93929,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8877364002",
-      "title": "Engineering Manager, Salesforce",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8877364002?gh_jid=8877364002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8857110002",
       "title": "Engineering Manager, Salesforce",
       "company": "Brex",
@@ -93964,19 +93938,6 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8857110002?gh_jid=8857110002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8904121002",
-      "title": "Engineering Manager, Salesforce",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8904121002?gh_jid=8904121002",
       "updatedAt": "2026-12-01T11:18:03-05:00",
       "source": "Direct ATS"
     },
@@ -93994,15 +93955,41 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8623291002",
-      "title": "Engineering Manager, Travel",
+      "id": "gh-8904121002",
+      "title": "Engineering Manager, Salesforce",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8904121002?gh_jid=8904121002",
+      "updatedAt": "2026-12-01T11:18:03-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8877364002",
+      "title": "Engineering Manager, Salesforce",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "Seattle, Washington, United States",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8623291002?gh_jid=8623291002",
+      "applyUrl": "https://www.brex.com/careers/8877364002?gh_jid=8877364002",
+      "updatedAt": "2026-12-01T11:18:03-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8641194002",
+      "title": "Engineering Manager, Travel",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "San Francisco, California, United States",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8641194002?gh_jid=8641194002",
       "updatedAt": "2026-12-01T11:18:00-05:00",
       "source": "Direct ATS"
     },
@@ -94020,15 +94007,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8641194002",
+      "id": "gh-8623291002",
       "title": "Engineering Manager, Travel",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
+      "location": "Seattle, Washington, United States",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8641194002?gh_jid=8641194002",
+      "applyUrl": "https://www.brex.com/careers/8623291002?gh_jid=8623291002",
       "updatedAt": "2026-12-01T11:18:00-05:00",
       "source": "Direct ATS"
     },
@@ -94046,19 +94033,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8461603002",
-      "title": "Enterprise Account Director",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8461603002?gh_jid=8461603002",
-      "updatedAt": "2026-12-01T16:05:55-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8461601002",
       "title": "Enterprise Account Director",
       "company": "Brex",
@@ -94072,6 +94046,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8461603002",
+      "title": "Enterprise Account Director",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8461603002?gh_jid=8461603002",
+      "updatedAt": "2026-12-01T16:05:55-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8461476002",
       "title": "Enterprise Account Director",
       "company": "Brex",
@@ -94082,19 +94069,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8461476002?gh_jid=8461476002",
       "updatedAt": "2026-12-01T16:05:50-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8979098002",
-      "title": "Enterprise Account Executive II",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8979098002?gh_jid=8979098002",
-      "updatedAt": "2026-12-10T15:10:59-05:00",
       "source": "Direct ATS"
     },
     {
@@ -94124,6 +94098,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8979098002",
+      "title": "Enterprise Account Executive II",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8979098002?gh_jid=8979098002",
+      "updatedAt": "2026-12-10T15:10:59-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8979094002",
       "title": "Enterprise Account Executive II",
       "company": "Brex",
@@ -94134,19 +94121,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8979094002?gh_jid=8979094002",
       "updatedAt": "2026-12-10T15:10:07-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8662161002",
-      "title": "Enterprise Client Sales Executive",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8662161002?gh_jid=8662161002",
-      "updatedAt": "2026-12-01T16:05:57-05:00",
       "source": "Direct ATS"
     },
     {
@@ -94163,6 +94137,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8662161002",
+      "title": "Enterprise Client Sales Executive",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8662161002?gh_jid=8662161002",
+      "updatedAt": "2026-12-01T16:05:57-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8662157002",
       "title": "Enterprise Client Sales Executive",
       "company": "Brex",
@@ -94173,32 +94160,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8662157002?gh_jid=8662157002",
       "updatedAt": "2026-12-01T16:06:01-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8993786002",
-      "title": "Enterprise Customer Success Manager",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8993786002?gh_jid=8993786002",
-      "updatedAt": "2026-12-18T16:37:36-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8993718002",
-      "title": "Enterprise Customer Success Manager",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8993718002?gh_jid=8993718002",
-      "updatedAt": "2026-12-18T16:37:31-05:00",
       "source": "Direct ATS"
     },
     {
@@ -94228,16 +94189,29 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8152963002",
-      "title": "Enterprise Implementation Consultant",
+      "id": "gh-8993718002",
+      "title": "Enterprise Customer Success Manager",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
+      "location": "San Francisco, California, United States",
       "category": "engineering",
-      "experienceLevel": "mid",
+      "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8152963002?gh_jid=8152963002",
-      "updatedAt": "2026-12-01T16:05:35-05:00",
+      "applyUrl": "https://www.brex.com/careers/8993718002?gh_jid=8993718002",
+      "updatedAt": "2026-12-18T16:37:31-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8993786002",
+      "title": "Enterprise Customer Success Manager",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8993786002?gh_jid=8993786002",
+      "updatedAt": "2026-12-18T16:37:36-05:00",
       "source": "Direct ATS"
     },
     {
@@ -94280,16 +94254,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8989831002",
-      "title": "Enterprise Risk Analytics Senior Analyst",
+      "id": "gh-8152963002",
+      "title": "Enterprise Implementation Consultant",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
-      "category": "data",
-      "experienceLevel": "senior",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8989831002?gh_jid=8989831002",
-      "updatedAt": "2026-12-16T19:06:12-05:00",
+      "applyUrl": "https://www.brex.com/careers/8152963002?gh_jid=8152963002",
+      "updatedAt": "2026-12-01T16:05:35-05:00",
       "source": "Direct ATS"
     },
     {
@@ -94303,6 +94277,32 @@
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8989804002?gh_jid=8989804002",
       "updatedAt": "2026-12-16T19:01:19-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8989831002",
+      "title": "Enterprise Risk Analytics Senior Analyst",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
+      "category": "data",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8989831002?gh_jid=8989831002",
+      "updatedAt": "2026-12-16T19:06:12-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8606825002",
+      "title": "Finance Associate",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "New York, New York, United States",
+      "category": "engineering",
+      "experienceLevel": "entry",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8606825002?gh_jid=8606825002",
+      "updatedAt": "2026-12-01T11:17:59-05:00",
       "source": "Direct ATS"
     },
     {
@@ -94328,19 +94328,6 @@
       "experienceLevel": "entry",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8606833002?gh_jid=8606833002",
-      "updatedAt": "2026-12-01T11:17:59-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8606825002",
-      "title": "Finance Associate",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8606825002?gh_jid=8606825002",
       "updatedAt": "2026-12-01T11:17:59-05:00",
       "source": "Direct ATS"
     },
@@ -94397,84 +94384,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8903752002",
-      "title": "Fraud Strategy Associate",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
-      "category": "engineering",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8903752002?gh_jid=8903752002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8907499002",
-      "title": "Fraud Strategy Associate",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
-      "category": "engineering",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8907499002?gh_jid=8907499002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8907563002",
-      "title": "Fraud Strategy Associate",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "engineering",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8907563002?gh_jid=8907563002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8907584002",
-      "title": "Fraud Strategy Associate",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8907584002?gh_jid=8907584002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8907623002",
-      "title": "Fraud Strategy Associate",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8907623002?gh_jid=8907623002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8980165002",
-      "title": "GRC Engineer II",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8980165002?gh_jid=8980165002",
-      "updatedAt": "2026-12-09T19:29:04-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8978901002",
       "title": "GRC Engineer II",
       "company": "Brex",
@@ -94501,6 +94410,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8980165002",
+      "title": "GRC Engineer II",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8980165002?gh_jid=8980165002",
+      "updatedAt": "2026-12-09T19:29:04-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8980162002",
       "title": "GRC Engineer II",
       "company": "Brex",
@@ -94511,6 +94433,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8980162002?gh_jid=8980162002",
       "updatedAt": "2026-12-09T19:29:02-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8972923002",
+      "title": "GTM Systems Lead",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8972923002?gh_jid=8972923002",
+      "updatedAt": "2026-12-04T14:41:08-05:00",
       "source": "Direct ATS"
     },
     {
@@ -94553,29 +94488,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8972923002",
-      "title": "GTM Systems Lead",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8972923002?gh_jid=8972923002",
-      "updatedAt": "2026-12-04T14:41:08-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8984568002",
+      "id": "gh-8984569002",
       "title": "Head of Small Business & Startup Sales",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
+      "location": "Seattle, Washington, United States",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8984568002?gh_jid=8984568002",
-      "updatedAt": "2026-12-14T00:22:34-05:00",
+      "applyUrl": "https://www.brex.com/careers/8984569002?gh_jid=8984569002",
+      "updatedAt": "2026-12-14T00:22:42-05:00",
       "source": "Direct ATS"
     },
     {
@@ -94592,42 +94514,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8984569002",
+      "id": "gh-8984568002",
       "title": "Head of Small Business & Startup Sales",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
+      "location": "San Francisco, California, United States",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8984569002?gh_jid=8984569002",
-      "updatedAt": "2026-12-14T00:22:42-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8977322002",
-      "title": "International Counsel",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8977322002?gh_jid=8977322002",
-      "updatedAt": "2026-12-09T16:30:28-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8977363002",
-      "title": "International Counsel",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8977363002?gh_jid=8977363002",
-      "updatedAt": "2026-12-09T16:30:49-05:00",
+      "applyUrl": "https://www.brex.com/careers/8984568002?gh_jid=8984568002",
+      "updatedAt": "2026-12-14T00:22:34-05:00",
       "source": "Direct ATS"
     },
     {
@@ -94644,6 +94540,32 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8977363002",
+      "title": "International Counsel",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8977363002?gh_jid=8977363002",
+      "updatedAt": "2026-12-09T16:30:49-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8977322002",
+      "title": "International Counsel",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "New York, New York, United States",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8977322002?gh_jid=8977322002",
+      "updatedAt": "2026-12-09T16:30:28-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8965545002",
       "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
       "company": "Brex",
@@ -94657,19 +94579,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8965506002",
-      "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8965506002?gh_jid=8965506002",
-      "updatedAt": "2026-12-01T11:18:08-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8965546002",
       "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
       "company": "Brex",
@@ -94679,6 +94588,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8965546002?gh_jid=8965546002",
+      "updatedAt": "2026-12-01T11:18:08-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8965506002",
+      "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "San Francisco, California, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8965506002?gh_jid=8965506002",
       "updatedAt": "2026-12-01T11:18:08-05:00",
       "source": "Direct ATS"
     },
@@ -94709,15 +94631,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8580566002",
+      "id": "gh-8687488002",
       "title": "Manager, Cross-Border Payment Operations",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
+      "location": "San Francisco, California, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8580566002?gh_jid=8580566002",
+      "applyUrl": "https://www.brex.com/careers/8687488002?gh_jid=8687488002",
       "updatedAt": "2026-12-01T11:17:59-05:00",
       "source": "Direct ATS"
     },
@@ -94748,15 +94670,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8687488002",
+      "id": "gh-8580566002",
       "title": "Manager, Cross-Border Payment Operations",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
+      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8687488002?gh_jid=8687488002",
+      "applyUrl": "https://www.brex.com/careers/8580566002?gh_jid=8580566002",
       "updatedAt": "2026-12-01T11:17:59-05:00",
       "source": "Direct ATS"
     },
@@ -94826,32 +94748,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8963126002",
-      "title": "Mid-Market Customer Success Manager",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8963126002?gh_jid=8963126002",
-      "updatedAt": "2026-12-07T11:20:53-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8963127002",
-      "title": "Mid-Market Customer Success Manager",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8963127002?gh_jid=8963127002",
-      "updatedAt": "2026-12-07T11:21:31-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8963129002",
       "title": "Mid-Market Customer Success Manager",
       "company": "Brex",
@@ -94875,6 +94771,32 @@
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8963128002?gh_jid=8963128002",
       "updatedAt": "2026-12-07T11:22:20-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8963126002",
+      "title": "Mid-Market Customer Success Manager",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "San Francisco, California, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8963126002?gh_jid=8963126002",
+      "updatedAt": "2026-12-07T11:20:53-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8963127002",
+      "title": "Mid-Market Customer Success Manager",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "New York, New York, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8963127002?gh_jid=8963127002",
+      "updatedAt": "2026-12-07T11:21:31-05:00",
       "source": "Direct ATS"
     },
     {
@@ -94904,19 +94826,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8814410002",
-      "title": "Outbound Sales Development Representative",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8814410002?gh_jid=8814410002",
-      "updatedAt": "2026-12-01T11:18:01-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8831517002",
       "title": "Outbound Sales Development Representative",
       "company": "Brex",
@@ -94930,29 +94839,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8912610002",
-      "title": "Partnerships Manager, Accounting Channel",
+      "id": "gh-8814410002",
+      "title": "Outbound Sales Development Representative",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "San Francisco, California, United States",
       "category": "engineering",
-      "experienceLevel": "senior",
+      "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8912610002?gh_jid=8912610002",
-      "updatedAt": "2026-12-01T11:17:59-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8912611002",
-      "title": "Partnerships Manager, Accounting Channel",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8912611002?gh_jid=8912611002",
-      "updatedAt": "2026-12-01T11:17:59-05:00",
+      "applyUrl": "https://www.brex.com/careers/8814410002?gh_jid=8814410002",
+      "updatedAt": "2026-12-01T11:18:01-05:00",
       "source": "Direct ATS"
     },
     {
@@ -94969,29 +94865,29 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8697069002",
-      "title": "Product Counsel, Card",
+      "id": "gh-8912611002",
+      "title": "Partnerships Manager, Accounting Channel",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "New York, New York, United States",
       "category": "engineering",
-      "experienceLevel": "mid",
+      "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8697069002?gh_jid=8697069002",
-      "updatedAt": "2026-12-02T11:05:16-05:00",
+      "applyUrl": "https://www.brex.com/careers/8912611002?gh_jid=8912611002",
+      "updatedAt": "2026-12-01T11:17:59-05:00",
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8698359002",
-      "title": "Product Counsel, Card",
+      "id": "gh-8912610002",
+      "title": "Partnerships Manager, Accounting Channel",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
+      "location": "San Francisco, California, United States",
       "category": "engineering",
-      "experienceLevel": "mid",
+      "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8698359002?gh_jid=8698359002",
-      "updatedAt": "2026-12-02T11:05:20-05:00",
+      "applyUrl": "https://www.brex.com/careers/8912610002?gh_jid=8912610002",
+      "updatedAt": "2026-12-01T11:17:59-05:00",
       "source": "Direct ATS"
     },
     {
@@ -95008,6 +94904,32 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8698359002",
+      "title": "Product Counsel, Card",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8698359002?gh_jid=8698359002",
+      "updatedAt": "2026-12-02T11:05:20-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8697069002",
+      "title": "Product Counsel, Card",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "New York, New York, United States",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8697069002?gh_jid=8697069002",
+      "updatedAt": "2026-12-02T11:05:16-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8963004002",
       "title": "Revenue Operations Senior Analyst",
       "company": "Brex",
@@ -95018,6 +94940,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8963004002?gh_jid=8963004002",
       "updatedAt": "2026-12-04T14:17:04-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8963006002",
+      "title": "Revenue Operations Senior Analyst",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "data",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8963006002?gh_jid=8963006002",
+      "updatedAt": "2026-12-04T14:17:36-05:00",
       "source": "Direct ATS"
     },
     {
@@ -95047,19 +94982,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8963006002",
-      "title": "Revenue Operations Senior Analyst",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "data",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8963006002?gh_jid=8963006002",
-      "updatedAt": "2026-12-04T14:17:36-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8953051002",
       "title": "Risk Counsel",
       "company": "Brex",
@@ -95086,15 +95008,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8971519002",
+      "id": "gh-8962926002",
       "title": "Sales Manager, Small Business",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
+      "location": "San Francisco, California, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8971519002?gh_jid=8971519002",
+      "applyUrl": "https://www.brex.com/careers/8962926002?gh_jid=8962926002",
       "updatedAt": "2026-12-04T15:48:30-05:00",
       "source": "Direct ATS"
     },
@@ -95112,15 +95034,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8962926002",
+      "id": "gh-8971519002",
       "title": "Sales Manager, Small Business",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
+      "location": "Seattle, Washington, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8962926002?gh_jid=8962926002",
+      "applyUrl": "https://www.brex.com/careers/8971519002?gh_jid=8971519002",
       "updatedAt": "2026-12-04T15:48:30-05:00",
       "source": "Direct ATS"
     },
@@ -95177,6 +95099,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8929244002",
+      "title": "Senior Design Recruiter",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "San Francisco, California, United States",
+      "category": "product",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8929244002?gh_jid=8929244002",
+      "updatedAt": "2026-12-01T11:18:05-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8931335002",
       "title": "Senior Design Recruiter",
       "company": "Brex",
@@ -95216,16 +95151,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8929244002",
-      "title": "Senior Design Recruiter",
+      "id": "gh-8917093002",
+      "title": "Senior Director, Client Sales",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "San Francisco, California, United States",
-      "category": "product",
-      "experienceLevel": "senior",
+      "category": "engineering",
+      "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8929244002?gh_jid=8929244002",
-      "updatedAt": "2026-12-01T11:18:05-05:00",
+      "applyUrl": "https://www.brex.com/careers/8917093002?gh_jid=8917093002",
+      "updatedAt": "2026-12-01T11:18:04-05:00",
       "source": "Direct ATS"
     },
     {
@@ -95238,19 +95173,6 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8928812002?gh_jid=8928812002",
-      "updatedAt": "2026-12-01T11:18:04-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8917093002",
-      "title": "Senior Director, Client Sales",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8917093002?gh_jid=8917093002",
       "updatedAt": "2026-12-01T11:18:04-05:00",
       "source": "Direct ATS"
     },
@@ -95268,19 +95190,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8900330002",
-      "title": "Senior Finance Manager, Marketing",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8900330002?gh_jid=8900330002",
-      "updatedAt": "2026-12-10T17:33:44-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8965492002",
       "title": "Senior Finance Manager, Marketing",
       "company": "Brex",
@@ -95294,29 +95203,29 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8943620002",
-      "title": "Senior GRC Engineer",
+      "id": "gh-8900330002",
+      "title": "Senior Finance Manager, Marketing",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "New York, New York, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8943620002?gh_jid=8943620002",
-      "updatedAt": "2026-12-02T15:51:46-05:00",
+      "applyUrl": "https://www.brex.com/careers/8900330002?gh_jid=8900330002",
+      "updatedAt": "2026-12-10T17:33:44-05:00",
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8943780002",
+      "id": "gh-8943783002",
       "title": "Senior GRC Engineer",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
+      "location": "Vancouver, British Columbia, Canada",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8943780002?gh_jid=8943780002",
-      "updatedAt": "2026-12-02T15:51:55-05:00",
+      "applyUrl": "https://www.brex.com/careers/8943783002?gh_jid=8943783002",
+      "updatedAt": "2026-12-02T15:52:20-05:00",
       "source": "Direct ATS"
     },
     {
@@ -95333,16 +95242,42 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8943783002",
+      "id": "gh-8943780002",
       "title": "Senior GRC Engineer",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
+      "location": "Seattle, Washington, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8943783002?gh_jid=8943783002",
-      "updatedAt": "2026-12-02T15:52:20-05:00",
+      "applyUrl": "https://www.brex.com/careers/8943780002?gh_jid=8943780002",
+      "updatedAt": "2026-12-02T15:51:55-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8943620002",
+      "title": "Senior GRC Engineer",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "New York, New York, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8943620002?gh_jid=8943620002",
+      "updatedAt": "2026-12-02T15:51:46-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8784418002",
+      "title": "Senior Growth Marketing Manager, Paid Social",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8784418002?gh_jid=8784418002",
+      "updatedAt": "2026-12-01T11:18:01-05:00",
       "source": "Direct ATS"
     },
     {
@@ -95385,28 +95320,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8784418002",
-      "title": "Senior Growth Marketing Manager, Paid Social",
+      "id": "gh-8959354002",
+      "title": "Senior Lifecycle Marketing Manager, Customer",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "Seattle, Washington, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8784418002?gh_jid=8784418002",
-      "updatedAt": "2026-12-01T11:18:01-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8959174002",
-      "title": "Senior Lifecycle Marketing Manager, Customer",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8959174002?gh_jid=8959174002",
+      "applyUrl": "https://www.brex.com/careers/8959354002?gh_jid=8959354002",
       "updatedAt": "2026-12-01T11:18:07-05:00",
       "source": "Direct ATS"
     },
@@ -95424,15 +95346,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8959354002",
+      "id": "gh-8959174002",
       "title": "Senior Lifecycle Marketing Manager, Customer",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
+      "location": "New York, New York, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8959354002?gh_jid=8959354002",
+      "applyUrl": "https://www.brex.com/careers/8959174002?gh_jid=8959174002",
       "updatedAt": "2026-12-01T11:18:07-05:00",
       "source": "Direct ATS"
     },
@@ -95450,19 +95372,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8937150002",
-      "title": "Senior Manager, Technical Recruiting (Engineering)",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8937150002?gh_jid=8937150002",
-      "updatedAt": "2026-12-08T17:58:20-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8937133002",
       "title": "Senior Manager, Technical Recruiting (Engineering)",
       "company": "Brex",
@@ -95476,16 +95385,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8937146002",
-      "title": "Senior Manager, Technical Recruiting (Product & Design)",
+      "id": "gh-8937150002",
+      "title": "Senior Manager, Technical Recruiting (Engineering)",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "product",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8937146002?gh_jid=8937146002",
-      "updatedAt": "2026-12-08T18:04:04-05:00",
+      "applyUrl": "https://www.brex.com/careers/8937150002?gh_jid=8937150002",
+      "updatedAt": "2026-12-08T17:58:20-05:00",
       "source": "Direct ATS"
     },
     {
@@ -95515,16 +95424,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8935731002",
-      "title": "Senior Product Designer, T&E",
+      "id": "gh-8937146002",
+      "title": "Senior Manager, Technical Recruiting (Product & Design)",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "New York, New York, United States",
       "category": "product",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8935731002?gh_jid=8935731002",
-      "updatedAt": "2026-12-01T11:18:04-05:00",
+      "applyUrl": "https://www.brex.com/careers/8937146002?gh_jid=8937146002",
+      "updatedAt": "2026-12-08T18:04:04-05:00",
       "source": "Direct ATS"
     },
     {
@@ -95541,16 +95450,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8959595002",
-      "title": "Senior Product Manager, Expenses",
+      "id": "gh-8935731002",
+      "title": "Senior Product Designer, T&E",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "New York, New York, United States",
-      "category": "engineering",
+      "category": "product",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8959595002?gh_jid=8959595002",
-      "updatedAt": "2026-12-01T11:18:07-05:00",
+      "applyUrl": "https://www.brex.com/careers/8935731002?gh_jid=8935731002",
+      "updatedAt": "2026-12-01T11:18:04-05:00",
       "source": "Direct ATS"
     },
     {
@@ -95580,16 +95489,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8967970002",
-      "title": "Senior Product Manager, Travel",
+      "id": "gh-8959595002",
+      "title": "Senior Product Manager, Expenses",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
+      "location": "New York, New York, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8967970002?gh_jid=8967970002",
-      "updatedAt": "2026-12-01T20:34:07-05:00",
+      "applyUrl": "https://www.brex.com/careers/8959595002?gh_jid=8959595002",
+      "updatedAt": "2026-12-01T11:18:07-05:00",
       "source": "Direct ATS"
     },
     {
@@ -95619,15 +95528,28 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8935960002",
-      "title": "Senior Product Recruiter",
+      "id": "gh-8967970002",
+      "title": "Senior Product Manager, Travel",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
+      "location": "San Francisco, California, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8935960002?gh_jid=8935960002",
+      "applyUrl": "https://www.brex.com/careers/8967970002?gh_jid=8967970002",
+      "updatedAt": "2026-12-01T20:34:07-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8935955002",
+      "title": "Senior Product Recruiter",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "San Francisco, California, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8935955002?gh_jid=8935955002",
       "updatedAt": "2026-12-01T11:18:05-05:00",
       "source": "Direct ATS"
     },
@@ -95645,6 +95567,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8935960002",
+      "title": "Senior Product Recruiter",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "New York, New York, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8935960002?gh_jid=8935960002",
+      "updatedAt": "2026-12-01T11:18:05-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8935959002",
       "title": "Senior Product Recruiter",
       "company": "Brex",
@@ -95658,28 +95593,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8935955002",
-      "title": "Senior Product Recruiter",
+      "id": "gh-8815495002",
+      "title": "Senior Software Engineer, Backend (Product Engineering)",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "San Francisco, California, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8935955002?gh_jid=8935955002",
-      "updatedAt": "2026-12-01T11:18:05-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8815490002",
-      "title": "Senior Software Engineer, Backend (Product Engineering)",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8815490002?gh_jid=8815490002",
+      "applyUrl": "https://www.brex.com/careers/8815495002?gh_jid=8815495002",
       "updatedAt": "2026-12-01T11:18:02-05:00",
       "source": "Direct ATS"
     },
@@ -95697,15 +95619,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8815495002",
+      "id": "gh-8815490002",
       "title": "Senior Software Engineer, Backend (Product Engineering)",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
+      "location": "Seattle, Washington, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8815495002?gh_jid=8815495002",
+      "applyUrl": "https://www.brex.com/careers/8815490002?gh_jid=8815490002",
       "updatedAt": "2026-12-01T11:18:02-05:00",
       "source": "Direct ATS"
     },
@@ -95749,15 +95671,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8815462002",
+      "id": "gh-8815463002",
       "title": "Senior Software Engineer, Frontend",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
+      "location": "New York, New York, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8815462002?gh_jid=8815462002",
+      "applyUrl": "https://www.brex.com/careers/8815463002?gh_jid=8815463002",
       "updatedAt": "2026-12-01T11:18:02-05:00",
       "source": "Direct ATS"
     },
@@ -95775,15 +95697,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8815463002",
+      "id": "gh-8815462002",
       "title": "Senior Software Engineer, Frontend",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
+      "location": "San Francisco, California, United States",
       "category": "engineering",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8815463002?gh_jid=8815463002",
+      "applyUrl": "https://www.brex.com/careers/8815462002?gh_jid=8815462002",
       "updatedAt": "2026-12-01T11:18:02-05:00",
       "source": "Direct ATS"
     },
@@ -95814,19 +95736,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8617113002",
-      "title": "Senior Software Engineer, Release Infra",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8617113002?gh_jid=8617113002",
-      "updatedAt": "2026-12-01T11:17:59-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8617115002",
       "title": "Senior Software Engineer, Release Infra",
       "company": "Brex",
@@ -95840,42 +95749,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8971415002",
-      "title": "Senior Solutions Architect",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8971415002?gh_jid=8971415002",
-      "updatedAt": "2026-12-03T15:35:51-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8971403002",
-      "title": "Senior Solutions Architect",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8971403002?gh_jid=8971403002",
-      "updatedAt": "2026-12-03T15:33:42-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8971408002",
-      "title": "Senior Solutions Architect",
+      "id": "gh-8617113002",
+      "title": "Senior Software Engineer, Release Infra",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "San Francisco, California, United States",
       "category": "engineering",
-      "experienceLevel": "lead",
+      "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8971408002?gh_jid=8971408002",
-      "updatedAt": "2026-12-03T15:35:37-05:00",
+      "applyUrl": "https://www.brex.com/careers/8617113002?gh_jid=8617113002",
+      "updatedAt": "2026-12-01T11:17:59-05:00",
       "source": "Direct ATS"
     },
     {
@@ -95892,29 +95775,42 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8974935002",
-      "title": "Senior Solutions Consultant",
+      "id": "gh-8971408002",
+      "title": "Senior Solutions Architect",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "San Francisco, California, United States",
       "category": "engineering",
-      "experienceLevel": "senior",
+      "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8974935002?gh_jid=8974935002",
-      "updatedAt": "2026-12-07T16:58:26-05:00",
+      "applyUrl": "https://www.brex.com/careers/8971408002?gh_jid=8971408002",
+      "updatedAt": "2026-12-03T15:35:37-05:00",
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8974950002",
-      "title": "Senior Solutions Consultant",
+      "id": "gh-8971403002",
+      "title": "Senior Solutions Architect",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
+      "location": "New York, New York, United States",
       "category": "engineering",
-      "experienceLevel": "senior",
+      "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8974950002?gh_jid=8974950002",
-      "updatedAt": "2026-12-07T16:55:48-05:00",
+      "applyUrl": "https://www.brex.com/careers/8971403002?gh_jid=8971403002",
+      "updatedAt": "2026-12-03T15:33:42-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8971415002",
+      "title": "Senior Solutions Architect",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8971415002?gh_jid=8971415002",
+      "updatedAt": "2026-12-03T15:35:51-05:00",
       "source": "Direct ATS"
     },
     {
@@ -95931,6 +95827,32 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8974950002",
+      "title": "Senior Solutions Consultant",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8974950002?gh_jid=8974950002",
+      "updatedAt": "2026-12-07T16:55:48-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8974935002",
+      "title": "Senior Solutions Consultant",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "San Francisco, California, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8974935002?gh_jid=8974935002",
+      "updatedAt": "2026-12-07T16:58:26-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8974944002",
       "title": "Senior Solutions Consultant",
       "company": "Brex",
@@ -95944,6 +95866,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8432616002",
+      "title": "Senior Technical Recruiter",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8432616002?gh_jid=8432616002",
+      "updatedAt": "2026-12-01T11:17:57-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8432614002",
       "title": "Senior Technical Recruiter",
       "company": "Brex",
@@ -95953,6 +95888,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8432614002?gh_jid=8432614002",
+      "updatedAt": "2026-12-01T11:17:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8432615002",
+      "title": "Senior Technical Recruiter",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8432615002?gh_jid=8432615002",
       "updatedAt": "2026-12-01T11:17:58-05:00",
       "source": "Direct ATS"
     },
@@ -95970,32 +95918,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8432616002",
-      "title": "Senior Technical Recruiter",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8432616002?gh_jid=8432616002",
-      "updatedAt": "2026-12-01T11:17:57-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8432615002",
-      "title": "Senior Technical Recruiter",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8432615002?gh_jid=8432615002",
-      "updatedAt": "2026-12-01T11:17:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8858659002",
       "title": "Senior Technical Sourcer II",
       "company": "Brex",
@@ -96005,19 +95927,6 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8858659002?gh_jid=8858659002",
-      "updatedAt": "2026-12-01T11:18:02-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8858668002",
-      "title": "Senior Technical Sourcer II",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8858668002?gh_jid=8858668002",
       "updatedAt": "2026-12-01T11:18:02-05:00",
       "source": "Direct ATS"
     },
@@ -96048,15 +95957,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8815512002",
-      "title": "Software Engineer II, Backend",
+      "id": "gh-8858668002",
+      "title": "Senior Technical Sourcer II",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
+      "location": "San Francisco, California, United States",
       "category": "engineering",
-      "experienceLevel": "mid",
+      "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8815512002?gh_jid=8815512002",
+      "applyUrl": "https://www.brex.com/careers/8858668002?gh_jid=8858668002",
       "updatedAt": "2026-12-01T11:18:02-05:00",
       "source": "Direct ATS"
     },
@@ -96083,6 +95992,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8815438002?gh_jid=8815438002",
+      "updatedAt": "2026-12-01T11:18:02-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8815512002",
+      "title": "Software Engineer II, Backend",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8815512002?gh_jid=8815512002",
       "updatedAt": "2026-12-01T11:18:02-05:00",
       "source": "Direct ATS"
     },
@@ -96126,15 +96048,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8928935002",
+      "id": "gh-8939939002",
       "title": "Software Engineer II, Frontend (Banking)",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
+      "location": "Seattle, Washington, United States",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
+      "applyUrl": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
       "updatedAt": "2026-12-01T11:18:04-05:00",
       "source": "Direct ATS"
     },
@@ -96152,15 +96074,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8939939002",
+      "id": "gh-8928935002",
       "title": "Software Engineer II, Frontend (Banking)",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
+      "location": "New York, New York, United States",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8939939002?gh_jid=8939939002",
+      "applyUrl": "https://www.brex.com/careers/8928935002?gh_jid=8928935002",
       "updatedAt": "2026-12-01T11:18:04-05:00",
       "source": "Direct ATS"
     },
@@ -96204,19 +96126,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8536524002",
-      "title": "Solutions Consultant",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8536524002?gh_jid=8536524002",
-      "updatedAt": "2026-12-04T12:55:47-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8536526002",
       "title": "Solutions Consultant",
       "company": "Brex",
@@ -96243,6 +96152,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8536524002",
+      "title": "Solutions Consultant",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "New York, New York, United States",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8536524002?gh_jid=8536524002",
+      "updatedAt": "2026-12-04T12:55:47-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8968796002",
       "title": "Solutions Consultant, Banking",
       "company": "Brex",
@@ -96252,6 +96174,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8968796002?gh_jid=8968796002",
+      "updatedAt": "2026-12-04T12:55:27-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8968805002",
+      "title": "Solutions Consultant, Banking",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Seattle, Washington, United States",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
       "updatedAt": "2026-12-04T12:55:27-05:00",
       "source": "Direct ATS"
     },
@@ -96282,19 +96217,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8968805002",
-      "title": "Solutions Consultant, Banking",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
-      "updatedAt": "2026-12-04T12:55:27-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8782405002",
       "title": "Staff Brand Designer",
       "company": "Brex",
@@ -96321,15 +96243,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8966308002",
+      "id": "gh-8965883002",
       "title": "Staff Design Engineer, Design Infrastructure",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
+      "location": "San Francisco, California, United States",
       "category": "product",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8966308002?gh_jid=8966308002",
+      "applyUrl": "https://www.brex.com/careers/8965883002?gh_jid=8965883002",
       "updatedAt": "2026-12-01T11:18:08-05:00",
       "source": "Direct ATS"
     },
@@ -96347,28 +96269,28 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8965883002",
+      "id": "gh-8966308002",
       "title": "Staff Design Engineer, Design Infrastructure",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "product",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8965883002?gh_jid=8965883002",
-      "updatedAt": "2026-12-01T11:18:08-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8777938002",
-      "title": "Staff Product Designer",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "New York, New York, United States",
       "category": "product",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8777938002?gh_jid=8777938002",
+      "applyUrl": "https://www.brex.com/careers/8966308002?gh_jid=8966308002",
+      "updatedAt": "2026-12-01T11:18:08-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8777949002",
+      "title": "Staff Product Designer",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "San Francisco, California, United States",
+      "category": "product",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8777949002?gh_jid=8777949002",
       "updatedAt": "2026-12-01T11:18:01-05:00",
       "source": "Direct ATS"
     },
@@ -96386,15 +96308,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8777949002",
+      "id": "gh-8777938002",
       "title": "Staff Product Designer",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
+      "location": "New York, New York, United States",
       "category": "product",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8777949002?gh_jid=8777949002",
+      "applyUrl": "https://www.brex.com/careers/8777938002?gh_jid=8777938002",
       "updatedAt": "2026-12-01T11:18:01-05:00",
       "source": "Direct ATS"
     },
@@ -96409,19 +96331,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8616214002?gh_jid=8616214002",
       "updatedAt": "2026-12-01T11:18:00-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8980176002",
-      "title": "Staff Product Manager, Growth (Onboarding & Credit)",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8980176002?gh_jid=8980176002",
-      "updatedAt": "2026-12-18T14:51:29-05:00",
       "source": "Direct ATS"
     },
     {
@@ -96451,6 +96360,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8980176002",
+      "title": "Staff Product Manager, Growth (Onboarding & Credit)",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "New York, New York, United States",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8980176002?gh_jid=8980176002",
+      "updatedAt": "2026-12-18T14:51:29-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8854221002",
       "title": "Staff Software Engineer, Acquisition",
       "company": "Brex",
@@ -96460,6 +96382,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8854221002?gh_jid=8854221002",
+      "updatedAt": "2026-12-01T11:18:03-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8829325002",
+      "title": "Staff Software Engineer, Acquisition",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "San Francisco, California, United States",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8829325002?gh_jid=8829325002",
       "updatedAt": "2026-12-01T11:18:03-05:00",
       "source": "Direct ATS"
     },
@@ -96490,16 +96425,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8829325002",
-      "title": "Staff Software Engineer, Acquisition",
+      "id": "gh-8612473002",
+      "title": "Staff Software Engineer, Banking",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
       "location": "San Francisco, California, United States",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8829325002?gh_jid=8829325002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
+      "applyUrl": "https://www.brex.com/careers/8612473002?gh_jid=8612473002",
+      "updatedAt": "2026-12-01T11:18:00-05:00",
       "source": "Direct ATS"
     },
     {
@@ -96542,16 +96477,16 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8612473002",
-      "title": "Staff Software Engineer, Banking",
+      "id": "gh-8859393002",
+      "title": "Staff Software Engineer - Identity & Access Management",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
+      "location": "Seattle, Washington, United States",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8612473002?gh_jid=8612473002",
-      "updatedAt": "2026-12-01T11:18:00-05:00",
+      "applyUrl": "https://www.brex.com/careers/8859393002?gh_jid=8859393002",
+      "updatedAt": "2026-12-01T11:18:03-05:00",
       "source": "Direct ATS"
     },
     {
@@ -96564,32 +96499,6 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8859337002?gh_jid=8859337002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8922246002",
-      "title": "Staff Software Engineer - Identity & Access Management",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8922246002?gh_jid=8922246002",
-      "updatedAt": "2026-12-01T11:18:03-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8859393002",
-      "title": "Staff Software Engineer - Identity & Access Management",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "Seattle, Washington, United States",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8859393002?gh_jid=8859393002",
       "updatedAt": "2026-12-01T11:18:03-05:00",
       "source": "Direct ATS"
     },
@@ -96607,6 +96516,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8922246002",
+      "title": "Staff Software Engineer - Identity & Access Management",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "Vancouver, British Columbia, Canada",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8922246002?gh_jid=8922246002",
+      "updatedAt": "2026-12-01T11:18:03-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8430197002",
       "title": "Staff Software Engineer, Product Data Platform",
       "company": "Brex",
@@ -96616,19 +96538,6 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8430197002?gh_jid=8430197002",
-      "updatedAt": "2026-12-01T11:17:58-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8430182002",
-      "title": "Staff Software Engineer, Product Data Platform",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "San Francisco, California, United States",
-      "category": "data",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8430182002?gh_jid=8430182002",
       "updatedAt": "2026-12-01T11:17:58-05:00",
       "source": "Direct ATS"
     },
@@ -96646,6 +96555,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8430182002",
+      "title": "Staff Software Engineer, Product Data Platform",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "San Francisco, California, United States",
+      "category": "data",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8430182002?gh_jid=8430182002",
+      "updatedAt": "2026-12-01T11:17:58-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8635331002",
       "title": "Staff Software Engineer, Spend",
       "company": "Brex",
@@ -96659,15 +96581,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8623289002",
+      "id": "gh-8635342002",
       "title": "Staff Software Engineer, Spend",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
+      "location": "Vancouver, British Columbia, Canada",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8623289002?gh_jid=8623289002",
+      "applyUrl": "https://www.brex.com/careers/8635342002?gh_jid=8635342002",
       "updatedAt": "2026-12-01T11:18:00-05:00",
       "source": "Direct ATS"
     },
@@ -96685,15 +96607,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8635342002",
+      "id": "gh-8623289002",
       "title": "Staff Software Engineer, Spend",
       "company": "Brex",
       "logo": "\ud83d\udcb5",
-      "location": "Vancouver, British Columbia, Canada",
+      "location": "New York, New York, United States",
       "category": "engineering",
       "experienceLevel": "lead",
       "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8635342002?gh_jid=8635342002",
+      "applyUrl": "https://www.brex.com/careers/8623289002?gh_jid=8623289002",
       "updatedAt": "2026-12-01T11:18:00-05:00",
       "source": "Direct ATS"
     },
@@ -96750,19 +96672,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8970830002",
-      "title": "Talent Brand Manager",
-      "company": "Brex",
-      "logo": "\ud83d\udcb5",
-      "location": "New York, New York, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://www.brex.com/careers/8970830002?gh_jid=8970830002",
-      "updatedAt": "2026-12-17T16:56:51-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8965434002",
       "title": "Talent Brand Manager",
       "company": "Brex",
@@ -96773,6 +96682,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://www.brex.com/careers/8965434002?gh_jid=8965434002",
       "updatedAt": "2026-12-17T16:56:45-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8970830002",
+      "title": "Talent Brand Manager",
+      "company": "Brex",
+      "logo": "\ud83d\udcb5",
+      "location": "New York, New York, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://www.brex.com/careers/8970830002?gh_jid=8970830002",
+      "updatedAt": "2026-12-17T16:56:51-05:00",
       "source": "Direct ATS"
     },
     {
