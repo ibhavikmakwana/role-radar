@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-20T01:36:37.613469",
-  "totalJobs": 8412,
+  "generatedAt": "2026-12-20T07:28:01.405941",
+  "totalJobs": 8411,
   "jobs": [
     {
       "id": "gh-4461450008",
@@ -29605,19 +29605,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8288902",
-      "title": "Business Development Representative",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8415455",
       "title": "Business Development Representative",
       "company": "Cloudflare",
@@ -29627,6 +29614,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8415455?gh_jid=8415455",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8288902",
+      "title": "Business Development Representative",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8288902?gh_jid=8288902",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -29904,19 +29904,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8400327",
-      "title": "Customer Engineering Manager",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "lead",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8400327?gh_jid=8400327",
-      "updatedAt": "2026-12-16T00:02:51-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8400328",
       "title": "Customer Engineering Manager",
       "company": "Cloudflare",
@@ -29926,6 +29913,19 @@
       "experienceLevel": "lead",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8400328?gh_jid=8400328",
+      "updatedAt": "2026-12-16T00:02:51-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8400327",
+      "title": "Customer Engineering Manager",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "lead",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8400327?gh_jid=8400327",
       "updatedAt": "2026-12-16T00:02:51-05:00",
       "source": "Direct ATS"
     },
@@ -30476,6 +30476,32 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8417964",
+      "title": "Enterprise Account Executive",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Distributed",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417964?gh_jid=8417964",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8417979",
+      "title": "Enterprise Account Executive",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Distributed",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417979?gh_jid=8417979",
+      "updatedAt": "2026-12-11T16:18:52-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8417977",
       "title": "Enterprise Account Executive",
       "company": "Cloudflare",
@@ -30502,7 +30528,7 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8417979",
+      "id": "gh-8417970",
       "title": "Enterprise Account Executive",
       "company": "Cloudflare",
       "logo": "\u2601\ufe0f",
@@ -30510,33 +30536,7 @@
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417979?gh_jid=8417979",
-      "updatedAt": "2026-12-11T16:18:52-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8417964",
-      "title": "Enterprise Account Executive",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Distributed",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417964?gh_jid=8417964",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8417967",
-      "title": "Enterprise Account Executive",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417970?gh_jid=8417970",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -30554,15 +30554,15 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8417970",
+      "id": "gh-8417967",
       "title": "Enterprise Account Executive",
       "company": "Cloudflare",
       "logo": "\u2601\ufe0f",
-      "location": "Distributed",
+      "location": "Hybrid",
       "category": "engineering",
       "experienceLevel": "mid",
       "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417970?gh_jid=8417970",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8417967?gh_jid=8417967",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -30801,19 +30801,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8223480",
-      "title": "Hardware Systems Engineer",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "In-Office",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8223480?gh_jid=8223480",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8325821",
       "title": "Hardware Systems Engineer",
       "company": "Cloudflare",
@@ -30823,6 +30810,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8325821?gh_jid=8325821",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8223480",
+      "title": "Hardware Systems Engineer",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "In-Office",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8223480?gh_jid=8223480",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -30970,19 +30970,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8317970",
-      "title": "Inside Sales Representative",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8317970?gh_jid=8317970",
-      "updatedAt": "2026-12-16T06:55:27-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8317920",
       "title": "Inside Sales Representative",
       "company": "Cloudflare",
@@ -30993,6 +30980,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8317920?gh_jid=8317920",
       "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8317970",
+      "title": "Inside Sales Representative",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8317970?gh_jid=8317970",
+      "updatedAt": "2026-12-16T06:55:27-05:00",
       "source": "Direct ATS"
     },
     {
@@ -31035,19 +31035,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8502417",
-      "title": "Intern Program Manager (12 month contract)",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "entry",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
-      "updatedAt": "2026-12-18T20:01:42-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8502397",
       "title": "Intern Program Manager (12 month contract)",
       "company": "Cloudflare",
@@ -31058,6 +31045,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
       "updatedAt": "2026-12-18T20:01:22-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8502417",
+      "title": "Intern Program Manager (12 month contract)",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "entry",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
+      "updatedAt": "2026-12-18T20:01:42-05:00",
       "source": "Direct ATS"
     },
     {
@@ -31295,19 +31295,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8099671",
-      "title": "Network Deployment Engineer",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8099671?gh_jid=8099671",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8476762",
       "title": "Network Deployment Engineer",
       "company": "Cloudflare",
@@ -31321,6 +31308,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8099671",
+      "title": "Network Deployment Engineer",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8099671?gh_jid=8099671",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8088046",
       "title": "Network Deployment Engineer - APJC",
       "company": "Cloudflare",
@@ -31330,19 +31330,6 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8088046?gh_jid=8088046",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8418607",
-      "title": "Network Engineer",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "In-Office",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -31360,6 +31347,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8418607",
+      "title": "Network Engineer",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "In-Office",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8418860",
       "title": "Network Engineer",
       "company": "Cloudflare",
@@ -31369,6 +31369,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8418860?gh_jid=8418860",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8311366",
+      "title": "Network Operations Engineer",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8311366?gh_jid=8311366",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -31383,19 +31396,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8311376?gh_jid=8311376",
       "updatedAt": "2026-12-18T02:18:21-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8311366",
-      "title": "Network Operations Engineer",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8311366?gh_jid=8311366",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
     {
@@ -32569,19 +32569,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8441875",
-      "title": "Senior Customer Engineer, Digital Natives",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Distributed",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8441875?gh_jid=8441875",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8392921",
       "title": "Senior Customer Engineer, Digital Natives",
       "company": "Cloudflare",
@@ -32591,6 +32578,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8392921?gh_jid=8392921",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8441875",
+      "title": "Senior Customer Engineer, Digital Natives",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Distributed",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8441875?gh_jid=8441875",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -32933,19 +32933,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8131833",
-      "title": "Senior Customer Engineer, Public Sector Federal",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8131833?gh_jid=8131833",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7530475",
       "title": "Senior Customer Engineer, Public Sector Federal",
       "company": "Cloudflare",
@@ -32955,6 +32942,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/7530475?gh_jid=7530475",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8131833",
+      "title": "Senior Customer Engineer, Public Sector Federal",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8131833?gh_jid=8131833",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -33414,7 +33414,7 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8173707",
+      "id": "gh-8476869",
       "title": "Senior Forward Deployed Engineer",
       "company": "Cloudflare",
       "logo": "\u2601\ufe0f",
@@ -33422,8 +33422,8 @@
       "category": "fde",
       "experienceLevel": "senior",
       "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8476869?gh_jid=8476869",
+      "updatedAt": "2026-12-15T06:51:34-05:00",
       "source": "Direct ATS"
     },
     {
@@ -33436,6 +33436,19 @@
       "experienceLevel": "senior",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8385867?gh_jid=8385867",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8173707",
+      "title": "Senior Forward Deployed Engineer",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "fde",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8173707?gh_jid=8173707",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
@@ -33463,19 +33476,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8206674?gh_jid=8206674",
       "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8476869",
-      "title": "Senior Forward Deployed Engineer",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "fde",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8476869?gh_jid=8476869",
-      "updatedAt": "2026-12-15T06:51:34-05:00",
       "source": "Direct ATS"
     },
     {
@@ -33749,19 +33749,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8496263?gh_jid=8496263",
       "updatedAt": "2026-12-16T14:06:11-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-7474034",
-      "title": "Senior Majors Account Executive, Toronto",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Distributed",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/7474034?gh_jid=7474034",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
     {
@@ -36430,6 +36417,19 @@
       "source": "Direct ATS"
     },
     {
+      "id": "gh-8352969",
+      "title": "Technical Support Engineer, Zero Trust",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8352969?gh_jid=8352969",
+      "updatedAt": "2026-12-16T00:02:50-05:00",
+      "source": "Direct ATS"
+    },
+    {
       "id": "gh-8329758",
       "title": "Technical Support Engineer, Zero Trust",
       "company": "Cloudflare",
@@ -36456,19 +36456,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8352969",
-      "title": "Technical Support Engineer, Zero Trust",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8352969?gh_jid=8352969",
-      "updatedAt": "2026-12-16T00:02:50-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8438792",
       "title": "Technical Writer",
       "company": "Cloudflare",
@@ -36482,19 +36469,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8109271",
-      "title": "Territory Account Executive",
-      "company": "Cloudflare",
-      "logo": "\u2601\ufe0f",
-      "location": "Hybrid",
-      "category": "engineering",
-      "experienceLevel": "mid",
-      "atsType": "greenhouse",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8109271?gh_jid=8109271",
-      "updatedAt": "2026-12-04T14:24:15-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-8384276",
       "title": "Territory Account Executive",
       "company": "Cloudflare",
@@ -36504,6 +36478,19 @@
       "experienceLevel": "mid",
       "atsType": "greenhouse",
       "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276",
+      "updatedAt": "2026-12-04T14:24:15-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8109271",
+      "title": "Territory Account Executive",
+      "company": "Cloudflare",
+      "logo": "\u2601\ufe0f",
+      "location": "Hybrid",
+      "category": "engineering",
+      "experienceLevel": "mid",
+      "atsType": "greenhouse",
+      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8109271?gh_jid=8109271",
       "updatedAt": "2026-12-04T14:24:15-05:00",
       "source": "Direct ATS"
     },
