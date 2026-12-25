@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "generatedAt": "2026-12-25T16:58:30.008830",
-  "totalJobs": 8338,
+  "generatedAt": "2026-12-25T21:51:11.030244",
+  "totalJobs": 8337,
   "jobs": [
     {
       "id": "gh-4461450008",
@@ -44243,19 +44243,6 @@
       "source": "Direct ATS"
     },
     {
-      "id": "gh-8259970",
-      "title": "Senior Software Engineer, App Performance",
-      "company": "Roblox",
-      "logo": "\ud83c\udfae",
-      "location": "San Mateo, CA, United States",
-      "category": "engineering",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://careers.roblox.com/jobs/8259970?gh_jid=8259970",
-      "updatedAt": "2026-12-14T19:12:51-05:00",
-      "source": "Direct ATS"
-    },
-    {
       "id": "gh-7360413",
       "title": "Senior Software Engineer, App Performance",
       "company": "Roblox",
@@ -44266,6 +44253,19 @@
       "atsType": "greenhouse",
       "applyUrl": "https://careers.roblox.com/jobs/7360413?gh_jid=7360413",
       "updatedAt": "2026-12-14T19:19:02-05:00",
+      "source": "Direct ATS"
+    },
+    {
+      "id": "gh-8259970",
+      "title": "Senior Software Engineer, App Performance",
+      "company": "Roblox",
+      "logo": "\ud83c\udfae",
+      "location": "San Mateo, CA, United States",
+      "category": "engineering",
+      "experienceLevel": "senior",
+      "atsType": "greenhouse",
+      "applyUrl": "https://careers.roblox.com/jobs/8259970?gh_jid=8259970",
+      "updatedAt": "2026-12-14T19:12:51-05:00",
       "source": "Direct ATS"
     },
     {
@@ -44786,19 +44786,6 @@
       "atsType": "greenhouse",
       "applyUrl": "https://careers.roblox.com/jobs/8127033?gh_jid=8127033",
       "updatedAt": "2026-12-15T14:01:45-05:00",
-      "source": "Direct ATS"
-    },
-    {
-      "id": "gh-8287853",
-      "title": "Senior Software Engineer, Realtime Analytics Platform",
-      "company": "Roblox",
-      "logo": "\ud83c\udfae",
-      "location": "San Mateo, CA, United States",
-      "category": "data",
-      "experienceLevel": "senior",
-      "atsType": "greenhouse",
-      "applyUrl": "https://careers.roblox.com/jobs/8287853?gh_jid=8287853",
-      "updatedAt": "2026-12-15T12:22:22-05:00",
       "source": "Direct ATS"
     },
     {
